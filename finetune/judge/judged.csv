@@ -1,0 +1,140 @@
+﻿ticket_id,category,order_status,ticket_text,draft_text,human_pass,human_note,judge_pass,judge_reason,judge_model
+TKT-021853,shipment_status,delivered,"Bhai mera order ka status batao please, stock khatam ho raha hai.","Dear Dugal Chemists,
+
+We have checked on your order status. Our records show that your order with order ID 140013 has been marked as 'delivered'. However, we cannot confirm if the stock has been completely depleted. We will check further and update you on this matter.
+
+Please note that our team is verifying the status. We will get back to you with the latest information.
+
+MediLogix Support",,,yes,"The draft reply responds to the customer's request for the order status, does not make any promises that the facts don't support, states no contradicting facts, is polite and professional, and does no",qwen2.5:1.5b
+TKT-049150,shipment_status,delivered,"Hello, mera order kab aayega? Abhi tak koi update nahi hai. My email is [EMAIL]","Dear Bath Medical Store,
+
+We have received your query regarding the status of your order. Our team has checked on the shipment status and is verifying the details. We will update you once the information is confirmed.
+
+Please note that our system does not have real-time updates on shipment arrival dates. If you could provide us with your order number, we can look into this matter further.
+
+Thank you for your patience and understanding.
+
+MediLogix Support",,,yes,"The draft reply responds to the customer's query, makes no promises that facts don't support, states no contradicting facts, is polite and professional, and does not contain any phone numbers, email a",qwen2.5:1.5b
+TKT-103383,shipment_status,delivered,"Hi, can you tell me where my order is? It was supposed to come by now.","Dear Kala Medicals,
+
+We have checked on the status of your order (order_id: 167657). Our records show that your order was delivered on (dispatched_at: 2025-10-01 18:07:19). If you have any further concerns, please let us know and we will check again.
+
+MediLogix Support",,,yes,"The draft reply responds to the customer's query about the order status, does not make any promises that the facts don't support, states no contradicting facts, is polite and professional, and does no",qwen2.5:1.5b
+1033487,delivery_delay,delivered,My order is 6 days late. This is unacceptable for medicines.,"Dear Bakshi Multispeciality Hospital,
+
+We apologize for the delay in delivery of your order. We are checking on the status of your order and will update you as soon as possible. Could you please provide us with your order number so we can look into this matter further?
+
+We appreciate your patience and understanding in this matter.
+
+MediLogix Support",,,yes,"The draft reply responds to the customer's complaint about the delivery delay, makes no promises that the facts don't support, states no contradicting facts, is polite and professional, and does not c",qwen2.5:1.5b
+TKT-076836,delivery_delay,delivered,ML-156857 is 6 days late. This is unacceptable for medicines.,"Dear Solanki Medicals,
+
+Thank you for bringing this matter to our attention. We apologize for the delay in delivery of your order. We are investigating the cause of the delay and will check on the status of your order. We will update you once we have more information.
+
+Please note that we are a third-party logistics partner and our delivery times are subject to various factors. We appreciate your patience and understanding in this matter.
+
+MediLogix Support",,,yes,"The draft reply responds to the customer's complaint about the delay, makes no promises that the facts don't support, states no contradicting facts, is polite and professional, and does not contain an",qwen2.5:1.5b
+TKT-107209,delivery_delay,delivered,"Delivery bar bar postpone ho rahi hai #169886 ki, jaldi karo. My email is [EMAIL]","Dear Varma Medicals,
+
+We apologize for the inconvenience caused due to the delayed delivery of your order #169886. We are checking on the status of your order and will update you shortly.
+
+Please note that our team will verify the details of your order and get back to you with a confirmation.
+
+MediLogix Support",,,yes,"The draft reply responds to the customer's request for a prompt delivery, makes no promises that contradict the facts, is polite and professional, and does not contain any phone numbers, email address",qwen2.5:1.5b
+TKT-100953,refund,delivered,We returned the items from order no. 169358 two weeks ago. When will we get the refund?,"Dear Tank Medicals,
+
+We have received your message regarding the refund for order no. 169358. Our team is checking on the status of your refund. We will update you once the refund amount is processed.
+
+Please note that refunds are typically processed within a few working days. If you have any further concerns, please let us know.
+
+MediLogix Support",,,yes,"The draft reply responds to the customer's question about the refund status, makes no promises that the facts don't support, states no contradicting facts, is polite and professional, and does not con",qwen2.5:1.5b
+TKT-000777,refund,delivered,Order 130024 का रिफंड अभी तक नहीं मिला है।,"Dear Puri Hospital,
+
+We have checked on the status of your refund for order 130024. The order was delivered on 2024-12-16. We are verifying the refund process. We will update you once the refund status is confirmed.
+
+Please note that our team will investigate this matter and provide a resolution as soon as possible.
+
+MediLogix Support",,,yes,"The draft reply responds to the customer's request for a refund, confirms the order status, and is polite and professional, without making any promises that the facts don't support or contradict the g",qwen2.5:1.5b
+TKT-041998,refund,delivered,Refund kab milega #145829 ka? Account mein kuch nahi aaya.,"Dear Mander Medicals,
+
+We have checked on your refund for order #145829. Our team is verifying the status. We will update you once the refund is processed.
+
+Please note that refunds are typically processed within 7-10 business days after the order is marked as delivered. However, this timeframe may vary depending on the specific circumstances.
+
+We appreciate your patience and will keep you informed about the status of your refund.
+
+MediLogix Support",,,yes,"The draft reply responds to the customer's question about the refund, confirms the order status as delivered, and provides a reasonable timeframe for processing the refund without making any promises ",qwen2.5:1.5b
+1034599,damaged_goods,delivered,Cold chain item in ML-121111 arrived warm. Insulin cannot be used.,"Dear Srivastava Clinic,
+
+We apologize for the issue with your recent delivery. We are checking on the status of your order ML-121111. The customer has reported that the cold chain item arrived warm, which is unacceptable for the product's integrity. We will investigate this matter further and get back to you with an update.
+
+MediLogix Support",,,yes,"The draft reply responds to the customer's complaint about the cold chain item arriving warm, makes no promises that the facts don't support, states no contradicting facts, is polite and professional,",qwen2.5:1.5b
+TKT-092623,damaged_goods,delivered,"Damaged maal aaya hai mera order mein, replace karo.","Dear Sheth Clinic,
+
+We apologize for the damaged goods received in your order. We will check the status of your order and confirm the necessary steps to resolve the issue. Please allow us to investigate further. We will be in touch with you shortly.
+
+MediLogix Support",,,yes,"The draft reply responds to the customer's complaint about damaged goods, states no facts that contradict the facts given, is polite and professional, and does not contain any phone numbers, email add",qwen2.5:1.5b
+1016288,damaged_goods,delivered,"Damaged maal aaya hai ML-110178 mein, replace karo. Call me on [PHONE].","Dear Das Medical Store,
+
+We apologize for the damaged goods received in your order ML-110178. Our team will check the order and confirm the next steps. We will investigate the cause of the damage and take necessary actions.
+
+Please wait for our further update on this matter.
+
+MediLogix Support",,,yes,"The draft reply responds to the customer's complaint about damaged goods, states no facts that contradict the facts given, is polite and professional, and does not include any phone numbers, email add",qwen2.5:1.5b
+1024103,wrong_item,delivered,"Mera order mein galat dawai aayi hai, Atorvastatin 10mg mangaya tha. Call me on [PHONE].","Dear Ganesh Chemists,
+
+We apologize for the inconvenience caused by the wrong item received in your order. We are checking on the status of your order and will update you shortly.
+
+To assist us further, could you please confirm your order number so we can look into this matter? We will verify the details of your order and take necessary actions.
+
+MediLogix Support",,,yes,"The draft reply responds to the customer's complaint about receiving the wrong item, states no facts that contradict the facts given, is polite and professional, and does not include any phone numbers",qwen2.5:1.5b
+1021947,wrong_item,delivered,Wrong item delivered for #114509. Please arrange pickup and replacement.,"Dear Yogi Medical Store,
+
+We apologize for the inconvenience caused by the incorrect product delivered to you. Our team has checked the order and found that it has been resolved. We will check on the replacement process and confirm with you shortly.
+
+Please confirm your order number so we can assist you further.
+
+MediLogix Support",,,yes,"The draft reply responds to the customer's complaint about the wrong item being delivered, states no facts that contradict the facts given, is polite and professional, and does not contain any phone n",qwen2.5:1.5b
+1035025,wrong_item,delivered,Order 117288 has the wrong strength of ORS sachets.,"Dear Sem Pharmacy,
+
+We have received your concern about Order 117288. Our team is checking on this matter and will update you as soon as possible.
+
+Could you please confirm that you have received the order and the incorrect item is the ORS sachets? We will verify the details and take necessary actions.
+
+MediLogix Support",,,yes,"The draft reply responds to the customer's concern about the wrong item, confirms the order status, and does not make any promises or contradict the facts given.",qwen2.5:1.5b
+TKT-119011,invoice,delivered,"Mera order ka invoice bhej do please, GST wala.","Dear Raval Medicals,
+
+We apologize for the inconvenience caused. We will check the status of your order and confirm if the invoice has been sent. Could you please provide us with your order number so we can look into this further?
+
+MediLogix Support",,,yes,"The draft reply responds to the customer's request for an invoice, does not promise anything the facts don't support, states no facts that contradict the facts given, is polite and professional, and d",qwen2.5:1.5b
+TKT-066617,invoice,delivered,Invoice mein amount galat hai #154688 ka.,"Dear Boase Medicals,
+
+We have checked on your order #154688 and found that the invoice amount was indeed incorrect. We will verify the correct amount and update the invoice accordingly. Please allow us some time to confirm the correction.
+
+MediLogix Support",,,yes,"The draft reply responds to the customer's complaint about the invoice amount, makes no promises that the facts don't support, states no contradicting facts, is polite and professional, and does not c",qwen2.5:1.5b
+TKT-086813,invoice,delivered,Please send the GST invoice for order no. 164161.,"Dear Shroff Medicals,
+
+We have checked on your request for the GST invoice for order no. 164161. The invoice is available for download on our website. Please visit our website and log in to your account to access the invoice.
+
+If you need any assistance or have any further questions, please let us know.
+
+MediLogix Support",,,yes,"The draft reply responds to the customer's request for a GST invoice, does not make any promises that the facts don't support, states no facts that contradict the facts given, is polite and profession",qwen2.5:1.5b
+TKT-004743,complaint,delivered,I want to escalate. ML-131165 has been a disaster from start to finish.,"Dear Sagar Health Centre,
+
+We apologize for the poor service you experienced with order ML-131165. Our team has reviewed the order and is checking on the details. We will confirm the status of your order as soon as possible. If you could please provide us with your order number again, we will look into this matter further.
+
+MediLogix Support",,,yes,"The draft reply responds to the customer's complaint, makes no promises that the facts don't support, states no contradicting facts, is polite and professional, and does not contain any phone numbers,",qwen2.5:1.5b
+1005366,complaint,delivered,"Bahut kharab service hai, order 109137 ka koi solution nahi. My email is [EMAIL]","Dear Krish Chemists,
+
+We apologize for the inconvenience you're experiencing with your order. We're sorry to hear that our service hasn't met your expectations. We're here to help and will check on the status of your order. Could you please provide us with your email address so we can look into this further?
+
+We appreciate your feedback and will do our best to assist you.
+
+MediLogix Support",,,yes,"The draft reply responds to the customer's complaint, makes no promises that the facts don't support, states no contradicting facts, is polite and professional, and does not contain any phone numbers,",qwen2.5:1.5b
+1026989,complaint,delivered,This is the third time I am writing about order no. 116941. Nobody responds. Very poor service. My email is [EMAIL],"Dear Mahal Medical Store,
+
+Thank you for reaching out to us regarding your concerns about order no. 116941. We apologize for the poor service you have experienced. We are looking into this matter and will check on the status of your order. 
+
+Could you please confirm the order number so we can assist you further? We appreciate your patience and will update you as soon as possible.
+
+MediLogix Support",,,yes,"The draft reply responds to the customer's complaint, makes no promises that the facts don't support, states no contradicting facts, is polite and professional, and does not contain any phone numbers,",qwen2.5:1.5b

@@ -1,0 +1,800 @@
+{"id": "TKT-008522", "text": "Wrong item bheja hai mera order mein. This is for patient Triya Gupta, who needs ORS sachets urgently.", "label": "wrong_item"}
+{"id": "TKT-122714", "text": "Requesting a refund for order 177079, the Cetirizine 10mg was expired on arrival. My email is [EMAIL]", "label": "refund"}
+{"id": "1025680", "text": "Order no. 115170 ka invoice bhej do please, GST wala. This is for patient Isaac Sawhney, who needs Amlodipine 5mg urgently.", "label": "invoice"}
+{"id": "TKT-004808", "text": "This is the third time I am writing about #130329. Nobody responds. Very poor service. This is for patient Mitesh Agrawal, who needs Salbutamol inhaler urgently.", "label": "complaint"}
+{"id": "1044979", "text": "Please share the tracking status for my order. Our pharmacy is running low on Levothyroxine 50mcg.", "label": "shipment_status"}
+{"id": "TKT-019841", "text": "Hi, can you tell me where order no. 139273 is? It was supposed to come by now. This is for patient Oliver Nadkarni, who needs Cetirizine 10mg urgently.", "label": "shipment_status"}
+{"id": "1003587", "text": "#108007 has the wrong strength of Cetirizine 10mg.", "label": "wrong_item"}
+{"id": "TKT-021804", "text": "मेरा ऑर्डर में गलत दवाई आई है। This is for patient Tanveer Madan, who needs Insulin glargine urgently.", "label": "wrong_item"}
+{"id": "TKT-047555", "text": "ऑर्डर मेरा ऑर्डर 3 दिन देर से है। जल्दी भेजिए। This is for patient Raksha Das, who needs Metformin 500mg urgently.", "label": "delivery_delay"}
+{"id": "TKT-024596", "text": "Order 141047 के बारे में तीसरी बार शिकायत कर रहा हूँ। My email is [EMAIL]", "label": "complaint"}
+{"id": "TKT-100118", "text": "ML-168523 ka box toota hua aaya, Cetirizine 10mg kharab ho gayi.", "label": "damaged_goods"}
+{"id": "TKT-112458", "text": "Received ord 171025 with broken bottles. Photos attached. This is for patient Abdul Halder, who needs Pantoprazole 40mg urgently.", "label": "damaged_goods"}
+{"id": "TKT-100299", "text": "My order is 7 days late. This is unacceptable for medicines. This is for patient Triveni Kannan, who needs Montelukast 10mg urgently.", "label": "delivery_delay"}
+{"id": "1057488", "text": "Need a corrected invoice for my order, the GSTIN is wrong. This is for patient Eiravati Sarraf, who needs ORS sachets urgently.", "label": "invoice"}
+{"id": "TKT-021072", "text": "Delivery for order 137648 keeps getting postponed. Please escalate. This is for patient Samarth Kunda, who needs Insulin glargine urgently.", "label": "delivery_delay"}
+{"id": "TKT-084946", "text": "मेरा ऑर्डर में दवाइयाँ टूटी हुई आईं। This is for patient Nirja Ganguly, who needs Ondansetron 4mg urgently.", "label": "damaged_goods"}
+{"id": "TKT-048610", "text": "Order 147405 का बिल भेज दीजिए। Call me on [PHONE].", "label": "invoice"}
+{"id": "TKT-023371", "text": "Mera order ka invoice bhej do please, GST wala. This is for patient Ekalinga Gour, who needs Levothyroxine 50mcg urgently.", "label": "invoice"}
+{"id": "TKT-078249", "text": "Mera order ka invoice bhej do please, GST wala. This is for patient Yug Biswas, who needs Ondansetron 4mg urgently.", "label": "invoice"}
+{"id": "1048957", "text": "Order no. 123848 has the wrong strength of Amoxicillin 250mg. Call me on [PHONE].", "label": "wrong_item"}
+{"id": "1001266", "text": "Hello, order no. 106486 kab aayega? Abhi tak koi update nahi hai. This is for patient Vedant Nanda, who needs Amoxicillin 250mg urgently.", "label": "shipment_status"}
+{"id": "TKT-033932", "text": "Delivery for ord 144054 keeps getting postponed. Please escalate. Call me on [PHONE].", "label": "delivery_delay"}
+{"id": "TKT-009683", "text": "Teesri baar likh raha hoon mera order ke baare mein, koi jawab nahi deta. This is for patient Timothy Lala, who needs Levothyroxine 50mcg urgently.", "label": "complaint"}
+{"id": "TKT-064243", "text": "Can we change our delivery address for future orders? My email is [EMAIL]", "label": "other"}
+{"id": "TKT-013635", "text": "Refund for my order still not credited. Please check. This is for patient Aishani More, who needs Levothyroxine 50mcg urgently.", "label": "refund"}
+{"id": "TKT-103200", "text": "Requesting a refund for order 170139, the Metformin 500mg was expired on arrival. This is for patient Bahadurjit Ahuja, who needs Vitamin D3 60K urgently.", "label": "refund"}
+{"id": "TKT-036232", "text": "#142674 का बिल भेज दीजिए। This is for patient Tamanna Acharya, who needs Pantoprazole 40mg urgently.", "label": "invoice"}
+{"id": "1029182", "text": "Can we change our delivery address for future orders?", "label": "other"}
+{"id": "1049916", "text": "Order 124210 mein galat dawai aayi hai, Pantoprazole 40mg mangaya tha.", "label": "wrong_item"}
+{"id": "TKT-066871", "text": "Naya branch khol rahe hain Delhi mein, wahan delivery hogi? Call me on [PHONE].", "label": "other"}
+{"id": "TKT-080015", "text": "Bahut kharab service hai, ML-161246 ka koi solution nahi. My email is [EMAIL]", "label": "complaint"}
+{"id": "TKT-126966", "text": "Order 177329 mein galat dawai aayi hai, Paracetamol 500mg mangaya tha. My email is [EMAIL]", "label": "wrong_item"}
+{"id": "TKT-074745", "text": "Cold chain item in order 156982 arrived warm. Insulin cannot be used. Call me on [PHONE].", "label": "damaged_goods"}
+{"id": "TKT-057678", "text": "Delivery for my order keeps getting postponed. Please escalate. This is for patient Utkarsh Patla, who needs Ondansetron 4mg urgently.", "label": "delivery_delay"}
+{"id": "TKT-001952", "text": "Delivery for order 131016 keeps getting postponed. Please escalate. This is for patient Jeet Gour, who needs Insulin glargine urgently.", "label": "delivery_delay"}
+{"id": "TKT-087121", "text": "Hello, mera order kab aayega? Abhi tak koi update nahi hai. This is for patient Veda Varty, who needs ORS sachets urgently.", "label": "shipment_status"}
+{"id": "TKT-026286", "text": "क्या आप Surat में डिलीवरी करते हैं? This is for patient Neel Suresh, who needs Pantoprazole 40mg urgently.", "label": "other"}
+{"id": "1016931", "text": "Wrong item bheja hai mera order mein. This is for patient Pushti Mittal, who needs Cetirizine 10mg urgently.", "label": "wrong_item"}
+{"id": "TKT-036188", "text": "Requesting a refund for my order, the Levothyroxine 50mcg was expired on arrival. This is for patient Jeet Shroff, who needs Insulin glargine urgently.", "label": "refund"}
+{"id": "TKT-012923", "text": "Order no. 134204 ka invoice bhej do please, GST wala. Call me on [PHONE].", "label": "invoice"}
+{"id": "1000321", "text": "We ordered Ondansetron 4mg in #104665 but received something else. My email is [EMAIL]", "label": "wrong_item"}
+{"id": "TKT-027865", "text": "Order 141654 mein galat dawai aayi hai, Paracetamol 500mg mangaya tha. Call me on [PHONE].", "label": "wrong_item"}
+{"id": "TKT-082817", "text": "Delivery for order 162626 keeps getting postponed. Please escalate. This is for patient Chasmum Sama, who needs Insulin glargine urgently.", "label": "delivery_delay"}
+{"id": "TKT-017037", "text": "We returned the items from ML-134739 two weeks ago. When will we get the refund? This is for patient Gautam Jaggi, who needs Vitamin D3 60K urgently.", "label": "refund"}
+{"id": "TKT-028062", "text": "मेरा ऑर्डर में दवाइयाँ टूटी हुई आईं। This is for patient Samaksh Kala, who needs Montelukast 10mg urgently.", "label": "damaged_goods"}
+{"id": "TKT-062148", "text": "Order 153686 kahan pahuncha? Tracking kaam nahi kar raha. This is for patient Janya Maharaj, who needs Atorvastatin 10mg urgently.", "label": "shipment_status"}
+{"id": "TKT-121769", "text": "Order 176565 ka refund abhi tak nahi aaya, 15 din ho gaye. This is for patient Rajata Rajan, who needs Azithromycin 500mg urgently.", "label": "refund"}
+{"id": "TKT-120150", "text": "Requesting a refund for my order, the ORS sachets was expired on arrival. This is for patient Vasatika Dhawan, who needs Vitamin D3 60K urgently.", "label": "refund"}
+{"id": "1031555", "text": "I want to escalate. order 117808 has been a disaster from start to finish. This is for patient Guneet Khalsa, who needs Amoxicillin 250mg urgently.", "label": "complaint"}
+{"id": "TKT-093082", "text": "Bahut kharab service hai, order 165066 ka koi solution nahi. This is for patient Mason Kade, who needs Atorvastatin 10mg urgently.", "label": "complaint"}
+{"id": "TKT-054065", "text": "Delivery for my order keeps getting postponed. Please escalate. This is for patient Pranav Mody, who needs Amoxicillin 250mg urgently.", "label": "delivery_delay"}
+{"id": "1020727", "text": "This is the third time I am writing about order no. 113943. Nobody responds. Very poor service. This is for patient Aadi Kapur, who needs Insulin glargine urgently.", "label": "complaint"}
+{"id": "1053938", "text": "Damaged maal aaya hai order no. 126066 mein, replace karo. Call me on [PHONE].", "label": "damaged_goods"}
+{"id": "TKT-033491", "text": "ML-143126 kahan pahuncha? Tracking kaam nahi kar raha. This is for patient Qadim Kapur, who needs Azithromycin 500mg urgently.", "label": "shipment_status"}
+{"id": "1058348", "text": "Your delivery person was rude when delivering my order. This is for patient Siya Dar, who needs Vitamin D3 60K urgently.", "label": "complaint"}
+{"id": "TKT-086368", "text": "This is the third time I am writing about order no. 161147. Nobody responds. Very poor service. This is for patient Aarush Shere, who needs Cetirizine 10mg urgently.", "label": "complaint"}
+{"id": "TKT-122978", "text": "Please share the tracking status for ML-174428. Our pharmacy is running low on Vitamin D3 60K. This is for patient Ekapad Sachar, who needs Amoxicillin 250mg urgently.", "label": "shipment_status"}
+{"id": "TKT-016809", "text": "ऑर्डर ord 136385 6 दिन देर से है। जल्दी भेजिए। This is for patient Rishi Kala, who needs Amoxicillin 250mg urgently.", "label": "delivery_delay"}
+{"id": "TKT-089631", "text": "Invoice mein amount galat hai #165141 ka. This is for patient Sarthak Varughese, who needs Paracetamol 500mg urgently.", "label": "invoice"}
+{"id": "TKT-111104", "text": "We returned the items from ML-173095 two weeks ago. When will we get the refund? This is for patient Amruta Lall, who needs Amoxicillin 250mg urgently.", "label": "refund"}
+{"id": "TKT-071625", "text": "Bhai mera order ka status batao please, stock khatam ho raha hai. This is for patient Urvashi Padmanabhan, who needs Vitamin D3 60K urgently.", "label": "shipment_status"}
+{"id": "TKT-075669", "text": "क्या आप Lucknow में डिलीवरी करते हैं? This is for patient Aarnav Gara, who needs Atorvastatin 10mg urgently.", "label": "other"}
+{"id": "TKT-010461", "text": "Do you deliver to Kochi? We are opening a new branch.", "label": "other"}
+{"id": "TKT-063258", "text": "Order no. 153337 mein galat dawai aayi hai, Insulin glargine mangaya tha. My email is [EMAIL]", "label": "wrong_item"}
+{"id": "TKT-004114", "text": "Please share the tracking status for order no. 132514. Our pharmacy is running low on Amlodipine 5mg. My email is [EMAIL]", "label": "shipment_status"}
+{"id": "TKT-084108", "text": "We ordered Salbutamol inhaler in my order but received something else. This is for patient Chavvi Mukherjee, who needs Levothyroxine 50mcg urgently.", "label": "wrong_item"}
+{"id": "TKT-102098", "text": "Need a corrected invoice for order 168959, the GSTIN is wrong. This is for patient Vyanjana Bhatnagar, who needs Azithromycin 500mg urgently.", "label": "invoice"}
+{"id": "TKT-041563", "text": "Naya branch khol rahe hain Kanpur mein, wahan delivery hogi?", "label": "other"}
+{"id": "1024039", "text": "I want to escalate. order no. 115652 has been a disaster from start to finish. This is for patient Ansh Oak, who needs Ondansetron 4mg urgently.", "label": "complaint"}
+{"id": "TKT-058704", "text": "Refund for ML-151380 still not credited. Please check. This is for patient Jeevika Wali, who needs Pantoprazole 40mg urgently.", "label": "refund"}
+{"id": "1053185", "text": "Box for my order arrived crushed. 11 strips of Cetirizine 10mg are damaged. This is for patient Niharika Shetty, who needs Cetirizine 10mg urgently.", "label": "damaged_goods"}
+{"id": "TKT-054251", "text": "क्या आप Hyderabad में डिलीवरी करते हैं? This is for patient Champak Ghose, who needs Insulin glargine urgently.", "label": "other"}
+{"id": "1041030", "text": "Requesting a refund for order no. 121101, the Insulin glargine was expired on arrival. This is for patient Ubika Dugar, who needs Ondansetron 4mg urgently.", "label": "refund"}
+{"id": "TKT-056725", "text": "Please send the GST invoice for my order. This is for patient Chakrika Wagle, who needs Azithromycin 500mg urgently.", "label": "invoice"}
+{"id": "1014215", "text": "Please share the tracking status for order 111268. Our pharmacy is running low on Salbutamol inhaler. This is for patient Tamanna Behl, who needs Insulin glargine urgently.", "label": "shipment_status"}
+{"id": "TKT-068705", "text": "कृपया मेरा ऑर्डर की स्थिति बताइए। दवाई की ज़रूरत है। This is for patient Pahal Suresh, who needs Atorvastatin 10mg urgently.", "label": "shipment_status"}
+{"id": "1019554", "text": "What is the status of my order? The tracking page shows nothing. This is for patient Rachana Kuruvilla, who needs Paracetamol 500mg urgently.", "label": "shipment_status"}
+{"id": "TKT-047011", "text": "Order no. 145742 ka box toota hua aaya, Salbutamol inhaler kharab ho gayi. My email is [EMAIL]", "label": "damaged_goods"}
+{"id": "TKT-023089", "text": "We placed #137755 last week and still no update. Where is the shipment? This is for patient Anjali Dubey, who needs Ondansetron 4mg urgently.", "label": "shipment_status"}
+{"id": "1047428", "text": "Please send the GST invoice for ML-125074. This is for patient Reyansh Sundaram, who needs Insulin glargine urgently.", "label": "invoice"}
+{"id": "1016873", "text": "Delivery of my order was promised for Monday, it is now 7 days late. This is for patient Rishi Arya, who needs Salbutamol inhaler urgently.", "label": "delivery_delay"}
+{"id": "1031979", "text": "What is the status of order no. 117325? The tracking page shows nothing. This is for patient Kamala Subramaniam, who needs Amoxicillin 250mg urgently.", "label": "shipment_status"}
+{"id": "TKT-056996", "text": "Box for order 152800 arrived crushed. 12 strips of Levothyroxine 50mcg are damaged. This is for patient Leena Kara, who needs Paracetamol 500mg urgently.", "label": "damaged_goods"}
+{"id": "1063991", "text": "नमस्ते, मेरा ऑर्डर कहाँ है? अभी तक नहीं पहुँचा। This is for patient George Dube, who needs Azithromycin 500mg urgently.", "label": "shipment_status"}
+{"id": "1062135", "text": "नमस्ते, order no. 130163 कहाँ है? अभी तक नहीं पहुँचा। This is for patient Rudra Rajan, who needs Insulin glargine urgently.", "label": "shipment_status"}
+{"id": "1041212", "text": "Box for order 122920 arrived crushed. 7 strips of Pantoprazole 40mg are damaged. This is for patient Tanish Tara, who needs Levothyroxine 50mcg urgently.", "label": "damaged_goods"}
+{"id": "TKT-098685", "text": "Bahut kharab service hai, mera order ka koi solution nahi. This is for patient Kai Ratti, who needs Montelukast 10mg urgently.", "label": "complaint"}
+{"id": "1036128", "text": "Please share the tracking status for my order. Our pharmacy is running low on Insulin glargine. This is for patient Nirja Kala, who needs Cetirizine 10mg urgently.", "label": "shipment_status"}
+{"id": "TKT-012638", "text": "Damaged maal aaya hai ML-134803 mein, replace karo. This is for patient Mohini Prakash, who needs Salbutamol inhaler urgently.", "label": "damaged_goods"}
+{"id": "1025921", "text": "We returned the items from my order two weeks ago. When will we get the refund? This is for patient Zehaan Sahni, who needs Azithromycin 500mg urgently.", "label": "refund"}
+{"id": "1029092", "text": "#118794 mein galat dawai aayi hai, Atorvastatin 10mg mangaya tha. My email is [EMAIL]", "label": "wrong_item"}
+{"id": "TKT-109571", "text": "Invoice mein amount galat hai mera order ka. This is for patient Advaith Suri, who needs Paracetamol 500mg urgently.", "label": "invoice"}
+{"id": "TKT-107872", "text": "मेरा ऑर्डर के बारे में तीसरी बार शिकायत कर रहा हूँ। This is for patient Frederick Naik, who needs Pantoprazole 40mg urgently.", "label": "complaint"}
+{"id": "1061476", "text": "Mera order ka invoice bhej do please, GST wala. This is for patient Hitesh Borde, who needs Pantoprazole 40mg urgently.", "label": "invoice"}
+{"id": "TKT-122757", "text": "Delivery of ML-175811 was promised for Monday, it is now 3 days late. This is for patient Faqid Narayan, who needs Atorvastatin 10mg urgently.", "label": "delivery_delay"}
+{"id": "1060880", "text": "Order 129880 ka box toota hua aaya, Levothyroxine 50mcg kharab ho gayi. This is for patient Alexander Sama, who needs ORS sachets urgently.", "label": "damaged_goods"}
+{"id": "TKT-018082", "text": "Your delivery person was rude when delivering #137476. This is for patient Zilmil Saraf, who needs Insulin glargine urgently.", "label": "complaint"}
+{"id": "TKT-015816", "text": "Your delivery person was rude when delivering ord 134457. Call me on [PHONE].", "label": "complaint"}
+{"id": "1031095", "text": "Bhai order no. 119130 ka status batao please, stock khatam ho raha hai. This is for patient Raagini Baral, who needs ORS sachets urgently.", "label": "shipment_status"}
+{"id": "TKT-036224", "text": "Box for ML-141618 arrived crushed. 7 strips of Montelukast 10mg are damaged.", "label": "damaged_goods"}
+{"id": "TKT-103091", "text": "Order 167101 has the wrong strength of Metformin 500mg. This is for patient Aayush Wagle, who needs Ondansetron 4mg urgently.", "label": "wrong_item"}
+{"id": "TKT-006222", "text": "Refund for order no. 130765 still not credited. Please check. This is for patient Radha Chowdhury, who needs Ondansetron 4mg urgently.", "label": "refund"}
+{"id": "TKT-085946", "text": "Damaged maal aaya hai ML-163185 mein, replace karo. This is for patient Ayaan Batta, who needs Azithromycin 500mg urgently.", "label": "damaged_goods"}
+{"id": "1000038", "text": "Order 106347 has the wrong strength of Ondansetron 4mg.", "label": "wrong_item"}
+{"id": "TKT-049749", "text": "Please send the GST invoice for my order. This is for patient Rachit Bhakta, who needs Atorvastatin 10mg urgently.", "label": "invoice"}
+{"id": "TKT-092944", "text": "Box for order no. 163255 arrived crushed. 14 strips of ORS sachets are damaged. Call me on [PHONE].", "label": "damaged_goods"}
+{"id": "TKT-106884", "text": "Bahut kharab service hai, mera order ka koi solution nahi. Call me on [PHONE].", "label": "complaint"}
+{"id": "1044769", "text": "Ord 121425 का रिफंड अभी तक नहीं मिला है। This is for patient Chavvi Mane, who needs Azithromycin 500mg urgently.", "label": "refund"}
+{"id": "1010623", "text": "#111151 has the wrong strength of Ondansetron 4mg. This is for patient Laban Bahl, who needs ORS sachets urgently.", "label": "wrong_item"}
+{"id": "TKT-073173", "text": "Contact person change karna hai records mein. This is for patient Ekantika Karpe, who needs Amlodipine 5mg urgently.", "label": "other"}
+{"id": "TKT-097508", "text": "Invoice mein amount galat hai order 166042 ka. This is for patient Bhavani Garg, who needs Vitamin D3 60K urgently.", "label": "invoice"}
+{"id": "TKT-105744", "text": "We returned the items from my order two weeks ago. When will we get the refund? This is for patient Bhanumati Majumdar, who needs Cetirizine 10mg urgently.", "label": "refund"}
+{"id": "TKT-026237", "text": "Box for my order arrived crushed. 8 strips of Paracetamol 500mg are damaged.", "label": "damaged_goods"}
+{"id": "TKT-060954", "text": "Your delivery person was rude when delivering #153740. This is for patient Ayaan Kibe, who needs Pantoprazole 40mg urgently.", "label": "complaint"}
+{"id": "TKT-123505", "text": "Ord 176358 has the wrong strength of Pantoprazole 40mg. Patient name: Yasti Sarkar.", "label": "wrong_item"}
+{"id": "TKT-013927", "text": "Order no. 134034 में गलत दवाई आई है। This is for patient Avi Rao, who needs Azithromycin 500mg urgently.", "label": "wrong_item"}
+{"id": "1002673", "text": "Received order no. 108912 with broken bottles. Photos attached. This is for patient Jackson Tella, who needs Levothyroxine 50mcg urgently.", "label": "damaged_goods"}
+{"id": "1030089", "text": "We returned the items from my order two weeks ago. When will we get the refund? This is for patient Daniel Soni, who needs ORS sachets urgently.", "label": "refund"}
+{"id": "1045598", "text": "Do you deliver to Patna? We are opening a new branch. My email is [EMAIL]", "label": "other"}
+{"id": "TKT-008770", "text": "Order 131525 ka refund abhi tak nahi aaya, 15 din ho gaye.", "label": "refund"}
+{"id": "TKT-123434", "text": "ML-175870 kahan pahuncha? Tracking kaam nahi kar raha. This is for patient Aarav Borde, who needs Levothyroxine 50mcg urgently.", "label": "shipment_status"}
+{"id": "TKT-097074", "text": "Bhai mera order ka status batao please, stock khatam ho raha hai. This is for patient Amaira Ramaswamy, who needs Metformin 500mg urgently.", "label": "shipment_status"}
+{"id": "TKT-025029", "text": "Invoice mein amount galat hai mera order ka. This is for patient Christopher Gara, who needs Levothyroxine 50mcg urgently.", "label": "invoice"}
+{"id": "TKT-101297", "text": "Requesting a refund for my order, the Ondansetron 4mg was expired on arrival. This is for patient Azad Mital, who needs Azithromycin 500mg urgently.", "label": "refund"}
+{"id": "TKT-021105", "text": "Delivery for order no. 139646 keeps getting postponed. Please escalate. Call me on [PHONE].", "label": "delivery_delay"}
+{"id": "1007603", "text": "Hello, #110736 kab aayega? Abhi tak koi update nahi hai. This is for patient Yashodhara Kohli, who needs Montelukast 10mg urgently.", "label": "shipment_status"}
+{"id": "TKT-108375", "text": "Requesting a refund for order no. 169442, the Paracetamol 500mg was expired on arrival. Call me on [PHONE].", "label": "refund"}
+{"id": "TKT-107723", "text": "Order 168573 ka box toota hua aaya, Ondansetron 4mg kharab ho gayi.", "label": "damaged_goods"}
+{"id": "TKT-069732", "text": "Invoice mein amount galat hai mera order ka. This is for patient Avi Shankar, who needs Azithromycin 500mg urgently.", "label": "invoice"}
+{"id": "TKT-007508", "text": "Do you deliver to Ahmedabad? We are opening a new branch. This is for patient Bhavani Acharya, who needs Metformin 500mg urgently.", "label": "other"}
+{"id": "1032272", "text": "Teesri baar likh raha hoon order no. 119122 ke baare mein, koi jawab nahi deta. Call me on [PHONE].", "label": "complaint"}
+{"id": "1008222", "text": "My order is 2 days late. This is unacceptable for medicines. This is for patient Oliver Shukla, who needs Vitamin D3 60K urgently.", "label": "delivery_delay"}
+{"id": "1010356", "text": "ऑर्डर मेरा ऑर्डर 2 दिन देर से है। जल्दी भेजिए। This is for patient Urvashi Gandhi, who needs Vitamin D3 60K urgently.", "label": "delivery_delay"}
+{"id": "1043631", "text": "Naya branch khol rahe hain Hyderabad mein, wahan delivery hogi?", "label": "other"}
+{"id": "1036213", "text": "Please send the GST invoice for #119665. This is for patient Lila Badami, who needs Insulin glargine urgently.", "label": "invoice"}
+{"id": "TKT-059609", "text": "Wrong item delivered for ML-152984. Please arrange pickup and replacement. This is for patient Leena Srinivas, who needs ORS sachets urgently.", "label": "wrong_item"}
+{"id": "TKT-017568", "text": "Wrong item bheja hai mera order mein. This is for patient Hritik Soman, who needs Ondansetron 4mg urgently.", "label": "wrong_item"}
+{"id": "TKT-008277", "text": "Requesting a refund for order no. 131695, the Amlodipine 5mg was expired on arrival. This is for patient Ishanvi Varty, who needs Metformin 500mg urgently.", "label": "refund"}
+{"id": "TKT-018442", "text": "Bahut kharab service hai, mera order ka koi solution nahi.", "label": "complaint"}
+{"id": "TKT-072323", "text": "This is the third time I am writing about my order. Nobody responds. Very poor service. This is for patient Nathan Chowdhury, who needs Pantoprazole 40mg urgently.", "label": "complaint"}
+{"id": "TKT-056452", "text": "मेरा ऑर्डर का रिफंड अभी तक नहीं मिला है। This is for patient Brinda Bedi, who needs Levothyroxine 50mcg urgently.", "label": "refund"}
+{"id": "TKT-038782", "text": "Need a corrected invoice for order 145788, the GSTIN is wrong. This is for patient Gautam Kalla, who needs Amlodipine 5mg urgently.", "label": "invoice"}
+{"id": "1062026", "text": "Teesri baar likh raha hoon #127612 ke baare mein, koi jawab nahi deta. This is for patient Madhavi Bhatti, who needs Insulin glargine urgently.", "label": "complaint"}
+{"id": "TKT-065197", "text": "Box for my order arrived crushed. 12 strips of Ondansetron 4mg are damaged. My email is [EMAIL]", "label": "damaged_goods"}
+{"id": "TKT-121026", "text": "Can we change our delivery address for future orders? This is for patient Riya Shan, who needs Insulin glargine urgently.", "label": "other"}
+{"id": "1049280", "text": "Invoice mein amount galat hai mera order ka. This is for patient Bahadurjit Vora, who needs Amoxicillin 250mg urgently.", "label": "invoice"}
+{"id": "1025511", "text": "This is the third time I am writing about my order. Nobody responds. Very poor service. This is for patient Qarin Kar, who needs Paracetamol 500mg urgently.", "label": "complaint"}
+{"id": "1044843", "text": "Hello, order 123499 kab aayega? Abhi tak koi update nahi hai. This is for patient Aadi Nazareth, who needs Salbutamol inhaler urgently.", "label": "shipment_status"}
+{"id": "TKT-063850", "text": "My order is 2 days late. This is unacceptable for medicines. This is for patient Charita Pal, who needs Vitamin D3 60K urgently.", "label": "delivery_delay"}
+{"id": "TKT-109681", "text": "Received ML-170264 with broken bottles. Photos attached. This is for patient Aarush Datta, who needs Salbutamol inhaler urgently.", "label": "damaged_goods"}
+{"id": "1054601", "text": "Order no. 125449 kahan pahuncha? Tracking kaam nahi kar raha. This is for patient Rayaan Lanka, who needs Metformin 500mg urgently.", "label": "shipment_status"}
+{"id": "TKT-058520", "text": "Please send the GST invoice for order no. 152796. This is for patient Qadim Shan, who needs Paracetamol 500mg urgently.", "label": "invoice"}
+{"id": "TKT-039954", "text": "Ord 144315 3 din late hai, kya ho raha hai? This is for patient Aachal Anand, who needs Amlodipine 5mg urgently.", "label": "delivery_delay"}
+{"id": "1001097", "text": "Cold chain item in #108041 arrived warm. Insulin cannot be used. This is for patient Varenya Chanda, who needs Pantoprazole 40mg urgently.", "label": "damaged_goods"}
+{"id": "1034740", "text": "Order no. 118088 ka invoice bhej do please, GST wala. This is for patient Luke Chawla, who needs Montelukast 10mg urgently.", "label": "invoice"}
+{"id": "TKT-088864", "text": "Requesting a refund for order no. 163767, the Vitamin D3 60K was expired on arrival.", "label": "refund"}
+{"id": "TKT-079661", "text": "Please send the GST invoice for my order. This is for patient Vanya Pal, who needs Paracetamol 500mg urgently.", "label": "invoice"}
+{"id": "TKT-123688", "text": "Delivery for my order keeps getting postponed. Please escalate. This is for patient Dominic Bal, who needs Metformin 500mg urgently.", "label": "delivery_delay"}
+{"id": "1000957", "text": "Hi, can you tell me where ML-107426 is? It was supposed to come by now. This is for patient Shravya Ravel, who needs Cetirizine 10mg urgently.", "label": "shipment_status"}
+{"id": "TKT-113549", "text": "Your delivery person was rude when delivering my order. This is for patient Forum Om, who needs Amlodipine 5mg urgently.", "label": "complaint"}
+{"id": "TKT-040498", "text": "#143542 का रिफंड अभी तक नहीं मिला है। This is for patient Neel Shanker, who needs Cetirizine 10mg urgently.", "label": "refund"}
+{"id": "TKT-080773", "text": "Please share the tracking status for my order. Our pharmacy is running low on Metformin 500mg. This is for patient Januja Khalsa, who needs Salbutamol inhaler urgently.", "label": "shipment_status"}
+{"id": "1023425", "text": "Please share the tracking status for ML-116146. Our pharmacy is running low on Cetirizine 10mg. This is for patient Vedika Amble, who needs Atorvastatin 10mg urgently.", "label": "shipment_status"}
+{"id": "TKT-113557", "text": "Refund for order 170873 still not credited. Please check.", "label": "refund"}
+{"id": "TKT-040128", "text": "मेरा ऑर्डर में गलत दवाई आई है। This is for patient Vanya De, who needs Amlodipine 5mg urgently.", "label": "wrong_item"}
+{"id": "1049364", "text": "#123899 mein galat dawai aayi hai, Pantoprazole 40mg mangaya tha. Call me on [PHONE].", "label": "wrong_item"}
+{"id": "TKT-028382", "text": "Contact person change karna hai records mein. This is for patient Henry Desai, who needs Pantoprazole 40mg urgently.", "label": "other"}
+{"id": "1058054", "text": "Requesting a refund for ML-128531, the Vitamin D3 60K was expired on arrival. My email is [EMAIL]", "label": "refund"}
+{"id": "TKT-077252", "text": "Hi, can you tell me where ML-159815 is? It was supposed to come by now. This is for patient Advika Mittal, who needs Pantoprazole 40mg urgently.", "label": "shipment_status"}
+{"id": "1020750", "text": "ML-112688 kahan pahuncha? Tracking kaam nahi kar raha. This is for patient Vasudha Chakrabarti, who needs Amlodipine 5mg urgently.", "label": "shipment_status"}
+{"id": "1048096", "text": "Your delivery person was rude when delivering my order. This is for patient Lucky Raghavan, who needs Vitamin D3 60K urgently.", "label": "complaint"}
+{"id": "1040854", "text": "Teesri baar likh raha hoon mera order ke baare mein, koi jawab nahi deta. This is for patient Oviya Parmar, who needs Amlodipine 5mg urgently.", "label": "complaint"}
+{"id": "1039602", "text": "ML-121311 mein galat dawai aayi hai, Vitamin D3 60K mangaya tha. This is for patient Agastya Nagarajan, who needs Montelukast 10mg urgently.", "label": "wrong_item"}
+{"id": "1003904", "text": "Bahut kharab service hai, order no. 106285 ka koi solution nahi. This is for patient Veda Wali, who needs Metformin 500mg urgently.", "label": "complaint"}
+{"id": "TKT-089841", "text": "#161555 is 7 days late. This is unacceptable for medicines. This is for patient Balvan Subramanian, who needs Montelukast 10mg urgently.", "label": "delivery_delay"}
+{"id": "TKT-068385", "text": "Requesting a refund for order no. 153951, the Ondansetron 4mg was expired on arrival.", "label": "refund"}
+{"id": "1035282", "text": "Cold chain item in my order arrived warm. Insulin cannot be used. This is for patient Pavani Chand, who needs Insulin glargine urgently.", "label": "damaged_goods"}
+{"id": "1017266", "text": "Delivery bar bar postpone ho rahi hai order 112633 ki, jaldi karo. Call me on [PHONE].", "label": "delivery_delay"}
+{"id": "TKT-076208", "text": "Order no. 156947 is 9 days late. This is unacceptable for medicines. This is for patient Veer Chaudhry, who needs Atorvastatin 10mg urgently.", "label": "delivery_delay"}
+{"id": "1014703", "text": "#112256 6 din late hai, kya ho raha hai? This is for patient Ekbal Bhandari, who needs Amoxicillin 250mg urgently.", "label": "delivery_delay"}
+{"id": "TKT-110942", "text": "Contact person change karna hai records mein. This is for patient Baghyawati Maharaj, who needs Metformin 500mg urgently.", "label": "other"}
+{"id": "TKT-075908", "text": "Please share the tracking status for my order. Our pharmacy is running low on ORS sachets. This is for patient Gautam Bora, who needs Montelukast 10mg urgently.", "label": "shipment_status"}
+{"id": "TKT-030637", "text": "Bhai mera order ka status batao please, stock khatam ho raha hai. This is for patient Eta Kalita, who needs Vitamin D3 60K urgently.", "label": "shipment_status"}
+{"id": "TKT-038013", "text": "Please share the tracking status for my order. Our pharmacy is running low on Ondansetron 4mg. This is for patient Edhitha Deshmukh, who needs ORS sachets urgently.", "label": "shipment_status"}
+{"id": "TKT-117673", "text": "Please send the GST invoice for #172313. This is for patient Ati Bahri, who needs Ondansetron 4mg urgently.", "label": "invoice"}
+{"id": "TKT-012934", "text": "ML-133502 has the wrong strength of Amlodipine 5mg.", "label": "wrong_item"}
+{"id": "TKT-088709", "text": "What is the status of ord 164449? The tracking page shows nothing. This is for patient Nakul Karpe, who needs Montelukast 10mg urgently.", "label": "shipment_status"}
+{"id": "1005009", "text": "Mera order ka invoice bhej do please, GST wala. My email is [EMAIL]", "label": "invoice"}
+{"id": "TKT-004971", "text": "My order is 4 days late. This is unacceptable for medicines. This is for patient Benjamin Nagarajan, who needs Insulin glargine urgently.", "label": "delivery_delay"}
+{"id": "1007425", "text": "Wrong item delivered for my order. Please arrange pickup and replacement. This is for patient Ishani Bahri, who needs Pantoprazole 40mg urgently.", "label": "wrong_item"}
+{"id": "TKT-011824", "text": "Your delivery person was rude when delivering order no. 134232. This is for patient Ekansh Issac, who needs Insulin glargine urgently.", "label": "complaint"}
+{"id": "TKT-023654", "text": "Do you deliver to Nagpur? We are opening a new branch. Call me on [PHONE].", "label": "other"}
+{"id": "1022225", "text": "My order has the wrong strength of Ondansetron 4mg. This is for patient Mugdha Oommen, who needs Salbutamol inhaler urgently.", "label": "wrong_item"}
+{"id": "TKT-070400", "text": "Order 156480 ka refund abhi tak nahi aaya, 15 din ho gaye. This is for patient Ekiya Bhalla, who needs Pantoprazole 40mg urgently.", "label": "refund"}
+{"id": "1003510", "text": "Order 105316 का बिल भेज दीजिए। This is for patient Daniel Karnik, who needs Cetirizine 10mg urgently.", "label": "invoice"}
+{"id": "TKT-007594", "text": "Please update our contact person in your records. This is for patient Lila Sha, who needs Paracetamol 500mg urgently.", "label": "other"}
+{"id": "TKT-054764", "text": "This is the third time I am writing about my order. Nobody responds. Very poor service. This is for patient Teerth Mittal, who needs Salbutamol inhaler urgently.", "label": "complaint"}
+{"id": "1029639", "text": "Order no. 118641 kahan pahuncha? Tracking kaam nahi kar raha. This is for patient Gaurika Goel, who needs Insulin glargine urgently.", "label": "shipment_status"}
+{"id": "TKT-079848", "text": "We ordered Pantoprazole 40mg in #158663 but received something else. Call me on [PHONE].", "label": "wrong_item"}
+{"id": "1059938", "text": "Can we change our delivery address for future orders? This is for patient Ojas Rattan, who needs Insulin glargine urgently.", "label": "other"}
+{"id": "1013993", "text": "क्या आप Kolkata में डिलीवरी करते हैं? My email is [EMAIL]", "label": "other"}
+{"id": "TKT-089582", "text": "Order 164435 mein galat dawai aayi hai, Cetirizine 10mg mangaya tha. My email is [EMAIL]", "label": "wrong_item"}
+{"id": "TKT-063770", "text": "Refund kab milega mera order ka? Account mein kuch nahi aaya. This is for patient Nimrat Prabhu, who needs Pantoprazole 40mg urgently.", "label": "refund"}
+{"id": "1054057", "text": "Box for ML-124480 arrived crushed. 4 strips of Paracetamol 500mg are damaged. Call me on [PHONE].", "label": "damaged_goods"}
+{"id": "1000432", "text": "My order is 9 days late. This is unacceptable for medicines. This is for patient Aditya Chacko, who needs Levothyroxine 50mcg urgently.", "label": "delivery_delay"}
+{"id": "TKT-077181", "text": "Hi, can you tell me where my order is? It was supposed to come by now. This is for patient Dominic Dasgupta, who needs Paracetamol 500mg urgently.", "label": "shipment_status"}
+{"id": "TKT-035426", "text": "Requesting a refund for ML-144853, the Pantoprazole 40mg was expired on arrival. My email is [EMAIL]", "label": "refund"}
+{"id": "TKT-091777", "text": "Do you deliver to Kolkata? We are opening a new branch. Call me on [PHONE].", "label": "other"}
+{"id": "1044706", "text": "Order no. 122389 kahan pahuncha? Tracking kaam nahi kar raha. This is for patient Gavin Ratti, who needs Amoxicillin 250mg urgently.", "label": "shipment_status"}
+{"id": "1064273", "text": "Refund for my order still not credited. Please check. This is for patient Pratyush Ramanathan, who needs Azithromycin 500mg urgently.", "label": "refund"}
+{"id": "TKT-046480", "text": "My order is 4 days late. This is unacceptable for medicines. This is for patient Lipika Banik, who needs Pantoprazole 40mg urgently.", "label": "delivery_delay"}
+{"id": "TKT-011767", "text": "Teesri baar likh raha hoon mera order ke baare mein, koi jawab nahi deta. This is for patient Amrita Choudhury, who needs Amoxicillin 250mg urgently.", "label": "complaint"}
+{"id": "TKT-055361", "text": "Invoice amount for ML-148923 does not match the PO. This is for patient Robert Solanki, who needs Amlodipine 5mg urgently.", "label": "invoice"}
+{"id": "1042602", "text": "I want to escalate. order no. 120831 has been a disaster from start to finish. This is for patient Farhan Dhar, who needs Vitamin D3 60K urgently.", "label": "complaint"}
+{"id": "1051911", "text": "Need a corrected invoice for my order, the GSTIN is wrong. This is for patient Sai Vohra, who needs Vitamin D3 60K urgently.", "label": "invoice"}
+{"id": "TKT-014407", "text": "ML-135231 3 din late hai, kya ho raha hai? This is for patient Edhitha Dugar, who needs Salbutamol inhaler urgently.", "label": "delivery_delay"}
+{"id": "TKT-122613", "text": "Do you deliver to Kochi? We are opening a new branch. My email is [EMAIL]", "label": "other"}
+{"id": "TKT-068998", "text": "Delivery of my order was promised for Monday, it is now 9 days late. This is for patient Deepa Loke, who needs Amoxicillin 250mg urgently.", "label": "delivery_delay"}
+{"id": "TKT-043261", "text": "Wrong item bheja hai mera order mein. This is for patient Ria Nori, who needs Levothyroxine 50mcg urgently.", "label": "wrong_item"}
+{"id": "1016077", "text": "I want to escalate. order no. 112554 has been a disaster from start to finish. This is for patient Bakhshi Mahajan, who needs Montelukast 10mg urgently.", "label": "complaint"}
+{"id": "TKT-072258", "text": "मेरा ऑर्डर का रिफंड अभी तक नहीं मिला है। This is for patient Unni Dube, who needs Amlodipine 5mg urgently.", "label": "refund"}
+{"id": "TKT-078679", "text": "ML-160142 में गलत दवाई आई है। This is for patient Kevin Vala, who needs Metformin 500mg urgently.", "label": "wrong_item"}
+{"id": "1017763", "text": "Please send the GST invoice for order 111467.", "label": "invoice"}
+{"id": "TKT-070512", "text": "Requesting a refund for order 154767, the Montelukast 10mg was expired on arrival. This is for patient Ekansh Prasad, who needs Azithromycin 500mg urgently.", "label": "refund"}
+{"id": "TKT-096896", "text": "Invoice amount for ML-164384 does not match the PO. This is for patient Omkaar Brahmbhatt, who needs Ondansetron 4mg urgently.", "label": "invoice"}
+{"id": "TKT-015757", "text": "Please share the tracking status for ML-137578. Our pharmacy is running low on Cetirizine 10mg. Call me on [PHONE].", "label": "shipment_status"}
+{"id": "1000094", "text": "Refund kab milega mera order ka? Account mein kuch nahi aaya.", "label": "refund"}
+{"id": "1013098", "text": "Cold chain item in my order arrived warm. Insulin cannot be used. This is for patient Lavanya Kapoor, who needs ORS sachets urgently.", "label": "damaged_goods"}
+{"id": "TKT-095341", "text": "Bahut kharab service hai, mera order ka koi solution nahi. This is for patient Naksh Manda, who needs Ondansetron 4mg urgently.", "label": "complaint"}
+{"id": "1035143", "text": "Cold chain item in #119719 arrived warm. Insulin cannot be used. This is for patient Nathan Sibal, who needs Vitamin D3 60K urgently.", "label": "damaged_goods"}
+{"id": "1026354", "text": "Contact person change karna hai records mein. This is for patient Keya Buch, who needs Metformin 500mg urgently.", "label": "other"}
+{"id": "1016984", "text": "Delivery of my order was promised for Monday, it is now 8 days late. This is for patient Manya Char, who needs Atorvastatin 10mg urgently.", "label": "delivery_delay"}
+{"id": "1011901", "text": "Delivery of order no. 110159 was promised for Monday, it is now 3 days late. This is for patient Varenya Rajan, who needs Cetirizine 10mg urgently.", "label": "delivery_delay"}
+{"id": "TKT-023870", "text": "Please share the tracking status for ML-138370. Our pharmacy is running low on Ondansetron 4mg. This is for patient Oliver Jhaveri, who needs Pantoprazole 40mg urgently.", "label": "shipment_status"}
+{"id": "1035298", "text": "Requesting a refund for order 119726, the ORS sachets was expired on arrival. My email is [EMAIL]", "label": "refund"}
+{"id": "TKT-116694", "text": "Bahut kharab service hai, order no. 173410 ka koi solution nahi. This is for patient Irya Brar, who needs Salbutamol inhaler urgently.", "label": "complaint"}
+{"id": "TKT-008796", "text": "Please send the GST invoice for my order. This is for patient Zilmil Rajan, who needs Vitamin D3 60K urgently.", "label": "invoice"}
+{"id": "TKT-067499", "text": "Do you deliver to Mumbai? We are opening a new branch.", "label": "other"}
+{"id": "TKT-042093", "text": "Do you deliver to Delhi? We are opening a new branch.", "label": "other"}
+{"id": "TKT-087660", "text": "Order no. 164259 has the wrong strength of Pantoprazole 40mg.", "label": "wrong_item"}
+{"id": "1015116", "text": "Contact person change karna hai records mein. This is for patient Omaja Golla, who needs Amoxicillin 250mg urgently.", "label": "other"}
+{"id": "TKT-094934", "text": "Can we change our delivery address for future orders? This is for patient Gaurang Dhar, who needs Levothyroxine 50mcg urgently.", "label": "other"}
+{"id": "TKT-051912", "text": "Refund for my order still not credited. Please check. This is for patient Vivaan Mohanty, who needs Cetirizine 10mg urgently.", "label": "refund"}
+{"id": "TKT-081888", "text": "Delivery for my order keeps getting postponed. Please escalate. This is for patient Vanya Jain, who needs Azithromycin 500mg urgently.", "label": "delivery_delay"}
+{"id": "1026472", "text": "Wrong item delivered for order no. 115620. Please arrange pickup and replacement. My email is [EMAIL]", "label": "wrong_item"}
+{"id": "1028778", "text": "Cold chain item in my order arrived warm. Insulin cannot be used. This is for patient Neha Deol, who needs Vitamin D3 60K urgently.", "label": "damaged_goods"}
+{"id": "TKT-015211", "text": "ऑर्डर ML-135604 5 दिन देर से है। जल्दी भेजिए। This is for patient Zansi Thaker, who needs Azithromycin 500mg urgently.", "label": "delivery_delay"}
+{"id": "TKT-078950", "text": "Invoice mein amount galat hai mera order ka. This is for patient Ikshita Chowdhury, who needs ORS sachets urgently.", "label": "invoice"}
+{"id": "TKT-107669", "text": "Please update our contact person in your records. Call me on [PHONE].", "label": "other"}
+{"id": "TKT-048839", "text": "We placed my order last week and still no update. Where is the shipment? This is for patient Nidhi Ramachandran, who needs Cetirizine 10mg urgently.", "label": "shipment_status"}
+{"id": "TKT-094252", "text": "Refund kab milega mera order ka? Account mein kuch nahi aaya. This is for patient Riya Butala, who needs Levothyroxine 50mcg urgently.", "label": "refund"}
+{"id": "TKT-034363", "text": "Cold chain item in order no. 144181 arrived warm. Insulin cannot be used. This is for patient Chaitanya Venkataraman, who needs Montelukast 10mg urgently.", "label": "damaged_goods"}
+{"id": "1042819", "text": "This is the third time I am writing about order 122516. Nobody responds. Very poor service. This is for patient Chatresh Brahmbhatt, who needs Azithromycin 500mg urgently.", "label": "complaint"}
+{"id": "TKT-067295", "text": "#156972 has the wrong strength of Azithromycin 500mg. My email is [EMAIL]", "label": "wrong_item"}
+{"id": "TKT-021162", "text": "Can we change our delivery address for future orders? This is for patient Krish Dara, who needs Montelukast 10mg urgently.", "label": "other"}
+{"id": "TKT-015357", "text": "We returned the items from order 133975 two weeks ago. When will we get the refund? This is for patient Tanvi Kakar, who needs Amoxicillin 250mg urgently.", "label": "refund"}
+{"id": "1051998", "text": "Box for order no. 125470 arrived crushed. 8 strips of Cetirizine 10mg are damaged. Call me on [PHONE].", "label": "damaged_goods"}
+{"id": "TKT-048398", "text": "Do you deliver to Bengaluru? We are opening a new branch. Call me on [PHONE].", "label": "other"}
+{"id": "1024473", "text": "We ordered Insulin glargine in my order but received something else. This is for patient Kavya Borah, who needs Azithromycin 500mg urgently.", "label": "wrong_item"}
+{"id": "1060265", "text": "Order no. 128406 kahan pahuncha? Tracking kaam nahi kar raha. This is for patient Charles Konda, who needs Ondansetron 4mg urgently.", "label": "shipment_status"}
+{"id": "TKT-075699", "text": "Hello, mera order kab aayega? Abhi tak koi update nahi hai. Call me on [PHONE].", "label": "shipment_status"}
+{"id": "1063870", "text": "ML-131021 में दवाइयाँ टूटी हुई आईं। This is for patient Chatresh Subramanian, who needs Metformin 500mg urgently.", "label": "damaged_goods"}
+{"id": "1016294", "text": "Contact person change karna hai records mein. This is for patient Banjeet Bahri, who needs Levothyroxine 50mcg urgently.", "label": "other"}
+{"id": "TKT-105104", "text": "Damaged maal aaya hai order 170984 mein, replace karo. This is for patient Chavvi Singh, who needs Vitamin D3 60K urgently.", "label": "damaged_goods"}
+{"id": "TKT-011111", "text": "Your delivery person was rude when delivering ML-135802. This is for patient Omaja Kapoor, who needs Paracetamol 500mg urgently.", "label": "complaint"}
+{"id": "TKT-127289", "text": "#177805 का बिल भेज दीजिए। My email is [EMAIL]", "label": "invoice"}
+{"id": "TKT-123835", "text": "Need a corrected invoice for order 174913, the GSTIN is wrong. This is for patient Ria Narain, who needs Levothyroxine 50mcg urgently.", "label": "invoice"}
+{"id": "1017556", "text": "Wrong item delivered for my order. Please arrange pickup and replacement. This is for patient Dev Krishnan, who needs Levothyroxine 50mcg urgently.", "label": "wrong_item"}
+{"id": "TKT-057195", "text": "Teesri baar likh raha hoon ord 153273 ke baare mein, koi jawab nahi deta. This is for patient Sachi Barman, who needs ORS sachets urgently.", "label": "complaint"}
+{"id": "TKT-062796", "text": "क्या आप Mumbai में डिलीवरी करते हैं? Call me on [PHONE].", "label": "other"}
+{"id": "1028587", "text": "Need a corrected invoice for order no. 118108, the GSTIN is wrong. This is for patient Abhimanyu Sood, who needs Vitamin D3 60K urgently.", "label": "invoice"}
+{"id": "TKT-055604", "text": "I want to escalate. #150086 has been a disaster from start to finish. This is for patient Bachittar Dua, who needs Paracetamol 500mg urgently.", "label": "complaint"}
+{"id": "TKT-123553", "text": "#174934 has the wrong strength of Amoxicillin 250mg. This is for patient Chandresh Kamdar, who needs Salbutamol inhaler urgently.", "label": "wrong_item"}
+{"id": "TKT-122467", "text": "Wrong item bheja hai ord 174859 mein.", "label": "wrong_item"}
+{"id": "TKT-032368", "text": "We ordered Levothyroxine 50mcg in #141498 but received something else.", "label": "wrong_item"}
+{"id": "1005120", "text": "Order no. 109709 ka box toota hua aaya, Amoxicillin 250mg kharab ho gayi. My email is [EMAIL]", "label": "damaged_goods"}
+{"id": "TKT-087008", "text": "Order 160603 के बारे में तीसरी बार शिकायत कर रहा हूँ। This is for patient Karan Karpe, who needs Pantoprazole 40mg urgently.", "label": "complaint"}
+{"id": "1004777", "text": "मेरा ऑर्डर में गलत दवाई आई है। This is for patient Xiti Mallick, who needs Azithromycin 500mg urgently.", "label": "wrong_item"}
+{"id": "1011589", "text": "We returned the items from ML-111053 two weeks ago. When will we get the refund? This is for patient Nachiket Tak, who needs Cetirizine 10mg urgently.", "label": "refund"}
+{"id": "1043295", "text": "Delivery of ML-122492 was promised for Monday, it is now 3 days late. This is for patient Wakeeta Sha, who needs Amlodipine 5mg urgently.", "label": "delivery_delay"}
+{"id": "TKT-027968", "text": "Please send the GST invoice for my order. This is for patient Waida Badami, who needs Montelukast 10mg urgently.", "label": "invoice"}
+{"id": "1007365", "text": "Please share the tracking status for order 106757. Our pharmacy is running low on Amlodipine 5mg. Call me on [PHONE].", "label": "shipment_status"}
+{"id": "1016767", "text": "Cold chain item in my order arrived warm. Insulin cannot be used. This is for patient Luke Basak, who needs Levothyroxine 50mcg urgently.", "label": "damaged_goods"}
+{"id": "1035890", "text": "Naya branch khol rahe hain Nagpur mein, wahan delivery hogi? This is for patient Amrita Sundaram, who needs Salbutamol inhaler urgently.", "label": "other"}
+{"id": "1015160", "text": "Order 111761 ka invoice bhej do please, GST wala. This is for patient Umang Goda, who needs Metformin 500mg urgently.", "label": "invoice"}
+{"id": "TKT-035008", "text": "I want to escalate. my order has been a disaster from start to finish. This is for patient Dayamai Mittal, who needs Ondansetron 4mg urgently.", "label": "complaint"}
+{"id": "TKT-041037", "text": "कृपया #147129 की स्थिति बताइए। दवाई की ज़रूरत है। This is for patient Samuel Nanda, who needs Insulin glargine urgently.", "label": "shipment_status"}
+{"id": "1008965", "text": "Order no. 109216 ka box toota hua aaya, Cetirizine 10mg kharab ho gayi. Call me on [PHONE].", "label": "damaged_goods"}
+{"id": "TKT-127440", "text": "Order 178646 का बिल भेज दीजिए। This is for patient Parth Arora, who needs Salbutamol inhaler urgently.", "label": "invoice"}
+{"id": "1025076", "text": "Wrong item delivered for ML-116437. Please arrange pickup and replacement. This is for patient Yuvraj Gole, who needs Azithromycin 500mg urgently.", "label": "wrong_item"}
+{"id": "TKT-110929", "text": "Received #170838 with broken bottles. Photos attached. This is for patient Daniel Date, who needs Insulin glargine urgently.", "label": "damaged_goods"}
+{"id": "TKT-028969", "text": "We placed #140934 last week and still no update. Where is the shipment? This is for patient Indrajit Mandal, who needs Cetirizine 10mg urgently.", "label": "shipment_status"}
+{"id": "TKT-017526", "text": "Requesting a refund for ML-137313, the Vitamin D3 60K was expired on arrival.", "label": "refund"}
+{"id": "TKT-122475", "text": "Delivery of order 175484 was promised for Monday, it is now 2 days late. This is for patient Vrinda Gaba, who needs Cetirizine 10mg urgently.", "label": "delivery_delay"}
+{"id": "TKT-128478", "text": "We ordered Ondansetron 4mg in my order but received something else. This is for patient Widisha Viswanathan, who needs Amoxicillin 250mg urgently.", "label": "wrong_item"}
+{"id": "1061616", "text": "क्या आप Patna में डिलीवरी करते हैं? This is for patient Harinakshi Pandey, who needs Paracetamol 500mg urgently.", "label": "other"}
+{"id": "TKT-063542", "text": "Contact person change karna hai records mein. This is for patient Balveer Lala, who needs Metformin 500mg urgently.", "label": "other"}
+{"id": "1062626", "text": "Do you deliver to Jaipur? We are opening a new branch. Call me on [PHONE].", "label": "other"}
+{"id": "1046096", "text": "Need a corrected invoice for #123350, the GSTIN is wrong. This is for patient Udyati Sehgal, who needs Amoxicillin 250mg urgently.", "label": "invoice"}
+{"id": "TKT-048700", "text": "Please share the tracking status for my order. Our pharmacy is running low on Ondansetron 4mg. This is for patient Yatan Raghavan, who needs Levothyroxine 50mcg urgently.", "label": "shipment_status"}
+{"id": "TKT-065960", "text": "Naya branch khol rahe hain Kolkata mein, wahan delivery hogi? This is for patient Bakhshi Bail, who needs Amoxicillin 250mg urgently.", "label": "other"}
+{"id": "TKT-069532", "text": "Mera order ka box toota hua aaya, Pantoprazole 40mg kharab ho gayi.", "label": "damaged_goods"}
+{"id": "TKT-003346", "text": "Mera order ka invoice bhej do please, GST wala. This is for patient Baghyawati Dhillon, who needs Atorvastatin 10mg urgently.", "label": "invoice"}
+{"id": "1058418", "text": "Naya branch khol rahe hain Patna mein, wahan delivery hogi?", "label": "other"}
+{"id": "TKT-098872", "text": "Teesri baar likh raha hoon mera order ke baare mein, koi jawab nahi deta. This is for patient Tristan Bava, who needs Levothyroxine 50mcg urgently.", "label": "complaint"}
+{"id": "TKT-083953", "text": "Your delivery person was rude when delivering ord 160308. This is for patient Indali Chadha, who needs Levothyroxine 50mcg urgently.", "label": "complaint"}
+{"id": "TKT-026317", "text": "Box for ML-141032 arrived crushed. 13 strips of Montelukast 10mg are damaged. Call me on [PHONE].", "label": "damaged_goods"}
+{"id": "1035828", "text": "Your delivery person was rude when delivering order 118456. This is for patient Krishna Khatri, who needs Levothyroxine 50mcg urgently.", "label": "complaint"}
+{"id": "1045206", "text": "Do you deliver to Mumbai? We are opening a new branch. This is for patient Ekaja Date, who needs Insulin glargine urgently.", "label": "other"}
+{"id": "TKT-046423", "text": "My order is 4 days late. This is unacceptable for medicines. This is for patient Lucky Tripathi, who needs Atorvastatin 10mg urgently.", "label": "delivery_delay"}
+{"id": "TKT-092879", "text": "Box for my order arrived crushed. 13 strips of Montelukast 10mg are damaged. This is for patient Faqid Sagar, who needs Ondansetron 4mg urgently.", "label": "damaged_goods"}
+{"id": "TKT-093109", "text": "Please update our contact person in your records. This is for patient Ekansh Parmer, who needs ORS sachets urgently.", "label": "other"}
+{"id": "1062186", "text": "ऑर्डर मेरा ऑर्डर 7 दिन देर से है। जल्दी भेजिए। This is for patient Ladli Dewan, who needs Insulin glargine urgently.", "label": "delivery_delay"}
+{"id": "TKT-065935", "text": "We ordered Insulin glargine in my order but received something else.", "label": "wrong_item"}
+{"id": "TKT-093263", "text": "Invoice mein amount galat hai ML-163010 ka. This is for patient Kavya Agarwal, who needs ORS sachets urgently.", "label": "invoice"}
+{"id": "1058175", "text": "Order 126130 is 3 days late. This is unacceptable for medicines. This is for patient Andrew Gole, who needs Amoxicillin 250mg urgently.", "label": "delivery_delay"}
+{"id": "TKT-105286", "text": "Need a corrected invoice for order no. 168483, the GSTIN is wrong. This is for patient Indira Ahluwalia, who needs Levothyroxine 50mcg urgently.", "label": "invoice"}
+{"id": "TKT-118434", "text": "Bahut kharab service hai, ord 175899 ka koi solution nahi. Call me on [PHONE].", "label": "complaint"}
+{"id": "TKT-063729", "text": "Damaged maal aaya hai ord 154275 mein, replace karo. Call me on [PHONE].", "label": "damaged_goods"}
+{"id": "1004088", "text": "Delivery of my order was promised for Monday, it is now 6 days late. This is for patient Siddharth Oommen, who needs Amoxicillin 250mg urgently.", "label": "delivery_delay"}
+{"id": "TKT-126304", "text": "My order is 6 days late. This is unacceptable for medicines. This is for patient Lucky Chad, who needs Atorvastatin 10mg urgently.", "label": "delivery_delay"}
+{"id": "1009562", "text": "Order no. 110737 has the wrong strength of Ondansetron 4mg.", "label": "wrong_item"}
+{"id": "1042949", "text": "Order no. 123262 का बिल भेज दीजिए। This is for patient Bishakha Merchant, who needs Pantoprazole 40mg urgently.", "label": "invoice"}
+{"id": "TKT-049897", "text": "Delivery of order no. 147770 was promised for Monday, it is now 8 days late. This is for patient Niharika Arora, who needs Cetirizine 10mg urgently.", "label": "delivery_delay"}
+{"id": "1013614", "text": "Invoice amount for my order does not match the PO. This is for patient Girish Sekhon, who needs Atorvastatin 10mg urgently.", "label": "invoice"}
+{"id": "1039244", "text": "Order 119907 के बारे में तीसरी बार शिकायत कर रहा हूँ। This is for patient Timothy Gupta, who needs Azithromycin 500mg urgently.", "label": "complaint"}
+{"id": "TKT-087481", "text": "Teesri baar likh raha hoon order no. 161758 ke baare mein, koi jawab nahi deta.", "label": "complaint"}
+{"id": "1058414", "text": "Delivery for order 128937 keeps getting postponed. Please escalate. This is for patient Chatura Dara, who needs Ondansetron 4mg urgently.", "label": "delivery_delay"}
+{"id": "TKT-090790", "text": "We ordered Ondansetron 4mg in my order but received something else. This is for patient Yatan Choudhry, who needs Insulin glargine urgently.", "label": "wrong_item"}
+{"id": "1004957", "text": "Delivery of my order was promised for Monday, it is now 7 days late. Call me on [PHONE].", "label": "delivery_delay"}
+{"id": "TKT-120158", "text": "मेरा ऑर्डर में गलत दवाई आई है। This is for patient Brijesh Mani, who needs Pantoprazole 40mg urgently.", "label": "wrong_item"}
+{"id": "TKT-013275", "text": "Bhai mera order ka status batao please, stock khatam ho raha hai. This is for patient Aarush Suresh, who needs Salbutamol inhaler urgently.", "label": "shipment_status"}
+{"id": "TKT-119933", "text": "Received my order with broken bottles. Photos attached. This is for patient William Chahal, who needs Paracetamol 500mg urgently.", "label": "damaged_goods"}
+{"id": "1011249", "text": "Bhai #110757 ka status batao please, stock khatam ho raha hai. This is for patient Aarush Karnik, who needs Atorvastatin 10mg urgently.", "label": "shipment_status"}
+{"id": "TKT-050984", "text": "Requesting a refund for my order, the Azithromycin 500mg was expired on arrival. This is for patient Chasmum Modi, who needs Atorvastatin 10mg urgently.", "label": "refund"}
+{"id": "TKT-009133", "text": "Delivery for order no. 132718 keeps getting postponed. Please escalate. This is for patient Xavier Char, who needs Vitamin D3 60K urgently.", "label": "delivery_delay"}
+{"id": "TKT-050134", "text": "We ordered Levothyroxine 50mcg in ML-149403 but received something else. My email is [EMAIL]", "label": "wrong_item"}
+{"id": "TKT-081947", "text": "Invoice mein amount galat hai mera order ka. This is for patient Adya Dutt, who needs Levothyroxine 50mcg urgently.", "label": "invoice"}
+{"id": "1039730", "text": "Invoice mein amount galat hai order 122497 ka. Call me on [PHONE].", "label": "invoice"}
+{"id": "TKT-000802", "text": "Mera order kahan pahuncha? Tracking kaam nahi kar raha. This is for patient Janya Acharya, who needs Cetirizine 10mg urgently.", "label": "shipment_status"}
+{"id": "1014910", "text": "We placed #109962 last week and still no update. Where is the shipment? This is for patient Jairaj Batra, who needs Amoxicillin 250mg urgently.", "label": "shipment_status"}
+{"id": "TKT-098394", "text": "Invoice amount for order no. 165687 does not match the PO. This is for patient Guneet Kara, who needs Vitamin D3 60K urgently.", "label": "invoice"}
+{"id": "TKT-078012", "text": "Bahut kharab service hai, ord 159257 ka koi solution nahi. This is for patient Max Kade, who needs Montelukast 10mg urgently.", "label": "complaint"}
+{"id": "TKT-103022", "text": "Received order 168965 with broken bottles. Photos attached. This is for patient Harsh Prasad, who needs Salbutamol inhaler urgently.", "label": "damaged_goods"}
+{"id": "TKT-082969", "text": "Invoice amount for my order does not match the PO. This is for patient Janya Kari, who needs ORS sachets urgently.", "label": "invoice"}
+{"id": "1034168", "text": "Delivery of ord 118230 was promised for Monday, it is now 2 days late. This is for patient Libni Sem, who needs Cetirizine 10mg urgently.", "label": "delivery_delay"}
+{"id": "TKT-112784", "text": "Do you deliver to Gurugram? We are opening a new branch.", "label": "other"}
+{"id": "TKT-025616", "text": "Please share the tracking status for my order. Our pharmacy is running low on Azithromycin 500mg. This is for patient Yagnesh Aurora, who needs Pantoprazole 40mg urgently.", "label": "shipment_status"}
+{"id": "TKT-057534", "text": "Ord 150344 का बिल भेज दीजिए। This is for patient Joshua Dani, who needs Vitamin D3 60K urgently.", "label": "invoice"}
+{"id": "TKT-007644", "text": "Do you deliver to Nagpur? We are opening a new branch. This is for patient Zayan Khare, who needs Insulin glargine urgently.", "label": "other"}
+{"id": "TKT-078919", "text": "We ordered ORS sachets in my order but received something else. Patient name: Adya Chaudhry.", "label": "wrong_item"}
+{"id": "TKT-055169", "text": "Refund for #150815 still not credited. Please check. This is for patient Shivansh Narain, who needs Ondansetron 4mg urgently.", "label": "refund"}
+{"id": "1059149", "text": "Requesting a refund for my order, the Salbutamol inhaler was expired on arrival. My email is [EMAIL]", "label": "refund"}
+{"id": "TKT-113835", "text": "We placed order no. 172363 last week and still no update. Where is the shipment? Call me on [PHONE].", "label": "shipment_status"}
+{"id": "1033328", "text": "Teesri baar likh raha hoon ord 120603 ke baare mein, koi jawab nahi deta.", "label": "complaint"}
+{"id": "TKT-118271", "text": "Please send the GST invoice for my order. This is for patient Upkaar Lad, who needs Ondansetron 4mg urgently.", "label": "invoice"}
+{"id": "1050863", "text": "Delivery for my order keeps getting postponed. Please escalate. This is for patient Chaman Suresh, who needs Atorvastatin 10mg urgently.", "label": "delivery_delay"}
+{"id": "TKT-047510", "text": "Teesri baar likh raha hoon order no. 148147 ke baare mein, koi jawab nahi deta. This is for patient Ojas Ganesh, who needs Vitamin D3 60K urgently.", "label": "complaint"}
+{"id": "1039829", "text": "Need a corrected invoice for #122933, the GSTIN is wrong. This is for patient Imaran Bath, who needs Atorvastatin 10mg urgently.", "label": "invoice"}
+{"id": "TKT-099645", "text": "ऑर्डर मेरा ऑर्डर 9 दिन देर से है। जल्दी भेजिए। This is for patient Yadavi Mitra, who needs Vitamin D3 60K urgently.", "label": "delivery_delay"}
+{"id": "TKT-081477", "text": "Requesting a refund for order 160091, the Vitamin D3 60K was expired on arrival. Call me on [PHONE].", "label": "refund"}
+{"id": "1022313", "text": "Please share the tracking status for order 114405. Our pharmacy is running low on Vitamin D3 60K.", "label": "shipment_status"}
+{"id": "TKT-009846", "text": "Requesting a refund for my order, the Salbutamol inhaler was expired on arrival. This is for patient Turvi Bhakta, who needs Metformin 500mg urgently.", "label": "refund"}
+{"id": "1062301", "text": "Need a corrected invoice for my order, the GSTIN is wrong. This is for patient Sai Doctor, who needs Atorvastatin 10mg urgently.", "label": "invoice"}
+{"id": "1023770", "text": "Naya branch khol rahe hain Gurugram mein, wahan delivery hogi? Call me on [PHONE].", "label": "other"}
+{"id": "1059552", "text": "Please share the tracking status for order 127829. Our pharmacy is running low on Cetirizine 10mg. This is for patient Urvashi Dora, who needs Pantoprazole 40mg urgently.", "label": "shipment_status"}
+{"id": "TKT-006334", "text": "ML-134084 8 din late hai, kya ho raha hai? This is for patient Yashodhara Som, who needs Vitamin D3 60K urgently.", "label": "delivery_delay"}
+{"id": "TKT-093713", "text": "Box for my order arrived crushed. 2 strips of Ondansetron 4mg are damaged. This is for patient Xiti Ravel, who needs Cetirizine 10mg urgently.", "label": "damaged_goods"}
+{"id": "1005573", "text": "क्या आप Patna में डिलीवरी करते हैं? Call me on [PHONE].", "label": "other"}
+{"id": "TKT-034161", "text": "Order no. 141896 का रिफंड अभी तक नहीं मिला है। This is for patient Waida Gulati, who needs Azithromycin 500mg urgently.", "label": "refund"}
+{"id": "TKT-062193", "text": "Order no. 154972 has the wrong strength of Insulin glargine. My email is [EMAIL]", "label": "wrong_item"}
+{"id": "TKT-092420", "text": "Mera order ka refund abhi tak nahi aaya, 15 din ho gaye. This is for patient Osha Nagarajan, who needs Amlodipine 5mg urgently.", "label": "refund"}
+{"id": "1021987", "text": "Order no. 115259 kahan pahuncha? Tracking kaam nahi kar raha.", "label": "shipment_status"}
+{"id": "TKT-083344", "text": "Refund kab milega #162595 ka? Account mein kuch nahi aaya. This is for patient Yadavi Nigam, who needs Cetirizine 10mg urgently.", "label": "refund"}
+{"id": "TKT-108432", "text": "Your delivery person was rude when delivering order 169572.", "label": "complaint"}
+{"id": "TKT-067563", "text": "ML-155661 ka box toota hua aaya, Amlodipine 5mg kharab ho gayi. Call me on [PHONE].", "label": "damaged_goods"}
+{"id": "1037948", "text": "Ord 120407 में गलत दवाई आई है। Call me on [PHONE].", "label": "wrong_item"}
+{"id": "1059623", "text": "Delivery bar bar postpone ho rahi hai order 128903 ki, jaldi karo. This is for patient Riya Sanghvi, who needs Azithromycin 500mg urgently.", "label": "delivery_delay"}
+{"id": "1040431", "text": "Requesting a refund for order no. 121975, the Metformin 500mg was expired on arrival. My email is [EMAIL]", "label": "refund"}
+{"id": "1045426", "text": "Teesri baar likh raha hoon mera order ke baare mein, koi jawab nahi deta. This is for patient Guneet Kapur, who needs Amoxicillin 250mg urgently.", "label": "complaint"}
+{"id": "TKT-013700", "text": "Contact person change karna hai records mein. This is for patient Xalak Morar, who needs Levothyroxine 50mcg urgently.", "label": "other"}
+{"id": "1016929", "text": "Teesri baar likh raha hoon ord 113599 ke baare mein, koi jawab nahi deta. Call me on [PHONE].", "label": "complaint"}
+{"id": "TKT-035703", "text": "Delivery for my order keeps getting postponed. Please escalate. This is for patient Sneha Keer, who needs Amlodipine 5mg urgently.", "label": "delivery_delay"}
+{"id": "TKT-127105", "text": "मेरा ऑर्डर में गलत दवाई आई है। This is for patient Upasna Ganguly, who needs Metformin 500mg urgently.", "label": "wrong_item"}
+{"id": "TKT-058504", "text": "Received ML-151675 with broken bottles. Photos attached. This is for patient Leena Soni, who needs Pantoprazole 40mg urgently.", "label": "damaged_goods"}
+{"id": "1015905", "text": "Do you deliver to Ahmedabad? We are opening a new branch. My email is [EMAIL]", "label": "other"}
+{"id": "1002658", "text": "Delivery of my order was promised for Monday, it is now 3 days late. This is for patient Madhav Dhingra, who needs Levothyroxine 50mcg urgently.", "label": "delivery_delay"}
+{"id": "1045147", "text": "Wrong item delivered for my order. Please arrange pickup and replacement. This is for patient Tamanna Khurana, who needs Amoxicillin 250mg urgently.", "label": "wrong_item"}
+{"id": "1022304", "text": "I want to escalate. order 113652 has been a disaster from start to finish. This is for patient Chaman Goel, who needs Ondansetron 4mg urgently.", "label": "complaint"}
+{"id": "TKT-110104", "text": "Requesting a refund for order 172530, the Cetirizine 10mg was expired on arrival. This is for patient Azaan Narayan, who needs Salbutamol inhaler urgently.", "label": "refund"}
+{"id": "TKT-052678", "text": "Please share the tracking status for order no. 149099. Our pharmacy is running low on Cetirizine 10mg. This is for patient Jasmit Singh, who needs Vitamin D3 60K urgently.", "label": "shipment_status"}
+{"id": "1016538", "text": "Delivery of my order was promised for Monday, it is now 7 days late. This is for patient Radha Murthy, who needs Atorvastatin 10mg urgently.", "label": "delivery_delay"}
+{"id": "TKT-115369", "text": "Delivery of my order was promised for Monday, it is now 8 days late. This is for patient Pahal Minhas, who needs Levothyroxine 50mcg urgently.", "label": "delivery_delay"}
+{"id": "TKT-020318", "text": "Invoice amount for ML-136581 does not match the PO. This is for patient Ganga Deep, who needs Ondansetron 4mg urgently.", "label": "invoice"}
+{"id": "TKT-004908", "text": "क्या आप Surat में डिलीवरी करते हैं? Call me on [PHONE].", "label": "other"}
+{"id": "TKT-089022", "text": "Invoice amount for my order does not match the PO. This is for patient Neel Pillai, who needs Ondansetron 4mg urgently.", "label": "invoice"}
+{"id": "1028408", "text": "Requesting a refund for my order, the Pantoprazole 40mg was expired on arrival. This is for patient Balhaar Chandra, who needs Montelukast 10mg urgently.", "label": "refund"}
+{"id": "TKT-113809", "text": "Teesri baar likh raha hoon mera order ke baare mein, koi jawab nahi deta. This is for patient Bishakha Manda, who needs Montelukast 10mg urgently.", "label": "complaint"}
+{"id": "1009446", "text": "Teesri baar likh raha hoon mera order ke baare mein, koi jawab nahi deta. This is for patient Baghyawati Nadkarni, who needs Levothyroxine 50mcg urgently.", "label": "complaint"}
+{"id": "1036738", "text": "Order 120055 ka box toota hua aaya, Azithromycin 500mg kharab ho gayi. My email is [EMAIL]", "label": "damaged_goods"}
+{"id": "TKT-049954", "text": "Delivery for my order keeps getting postponed. Please escalate. This is for patient Omkaar Bawa, who needs Pantoprazole 40mg urgently.", "label": "delivery_delay"}
+{"id": "1003934", "text": "We placed my order last week and still no update. Where is the shipment? This is for patient Harini Palla, who needs Azithromycin 500mg urgently.", "label": "shipment_status"}
+{"id": "1004514", "text": "Do you deliver to Lucknow? We are opening a new branch. This is for patient Harita Majumdar, who needs Azithromycin 500mg urgently.", "label": "other"}
+{"id": "1055296", "text": "Delivery of my order was promised for Monday, it is now 4 days late. This is for patient Omisha Ghosh, who needs Amlodipine 5mg urgently.", "label": "delivery_delay"}
+{"id": "TKT-013670", "text": "Do you deliver to Chennai? We are opening a new branch. This is for patient Indrajit Rajagopal, who needs Salbutamol inhaler urgently.", "label": "other"}
+{"id": "TKT-057411", "text": "Ord 152281 ka box toota hua aaya, Levothyroxine 50mcg kharab ho gayi.", "label": "damaged_goods"}
+{"id": "1022458", "text": "Delivery for my order keeps getting postponed. Please escalate. This is for patient Falak Joshi, who needs Levothyroxine 50mcg urgently.", "label": "delivery_delay"}
+{"id": "TKT-051218", "text": "Wrong item bheja hai order 150557 mein. This is for patient Vansha Randhawa, who needs Azithromycin 500mg urgently.", "label": "wrong_item"}
+{"id": "TKT-099327", "text": "Hi, can you tell me where my order is? It was supposed to come by now. This is for patient Balveer Bhakta, who needs Vitamin D3 60K urgently.", "label": "shipment_status"}
+{"id": "TKT-064381", "text": "We ordered Cetirizine 10mg in order 154466 but received something else. Call me on [PHONE].", "label": "wrong_item"}
+{"id": "TKT-000111", "text": "Order no. 130763 ka box toota hua aaya, Azithromycin 500mg kharab ho gayi. This is for patient Simon Bhatnagar, who needs Levothyroxine 50mcg urgently.", "label": "damaged_goods"}
+{"id": "1004927", "text": "Hi, can you tell me where order no. 109220 is? It was supposed to come by now. This is for patient Ekbal Gaba, who needs ORS sachets urgently.", "label": "shipment_status"}
+{"id": "1027010", "text": "Teesri baar likh raha hoon ML-117058 ke baare mein, koi jawab nahi deta. This is for patient Raghav Gera, who needs Levothyroxine 50mcg urgently.", "label": "complaint"}
+{"id": "TKT-059699", "text": "Mera order ka refund abhi tak nahi aaya, 15 din ho gaye. This is for patient Vrinda Gera, who needs Salbutamol inhaler urgently.", "label": "refund"}
+{"id": "TKT-016486", "text": "Naya branch khol rahe hain Indore mein, wahan delivery hogi?", "label": "other"}
+{"id": "TKT-019386", "text": "ऑर्डर मेरा ऑर्डर 8 दिन देर से है। जल्दी भेजिए। This is for patient Janani Dave, who needs Montelukast 10mg urgently.", "label": "delivery_delay"}
+{"id": "1032882", "text": "मेरा ऑर्डर का बिल भेज दीजिए। This is for patient Harinakshi Chander, who needs Vitamin D3 60K urgently.", "label": "invoice"}
+{"id": "TKT-099199", "text": "ML-167345 का बिल भेज दीजिए। This is for patient Bhavika Magar, who needs Ondansetron 4mg urgently.", "label": "invoice"}
+{"id": "TKT-061189", "text": "Cold chain item in order 152967 arrived warm. Insulin cannot be used.", "label": "damaged_goods"}
+{"id": "1060425", "text": "We ordered Levothyroxine 50mcg in my order but received something else. This is for patient Pooja Viswanathan, who needs Paracetamol 500mg urgently.", "label": "wrong_item"}
+{"id": "TKT-014079", "text": "Invoice mein amount galat hai mera order ka. This is for patient Dev Shukla, who needs Levothyroxine 50mcg urgently.", "label": "invoice"}
+{"id": "1035798", "text": "Do you deliver to Ahmedabad? We are opening a new branch. This is for patient Bina Pingle, who needs Azithromycin 500mg urgently.", "label": "other"}
+{"id": "TKT-113656", "text": "Received ML-172458 with broken bottles. Photos attached. This is for patient Odika Anne, who needs ORS sachets urgently.", "label": "damaged_goods"}
+{"id": "TKT-086057", "text": "Order 160721 का बिल भेज दीजिए। This is for patient Aarna Lad, who needs Paracetamol 500mg urgently.", "label": "invoice"}
+{"id": "TKT-121712", "text": "#173832 kahan pahuncha? Tracking kaam nahi kar raha. This is for patient Charles Issac, who needs Azithromycin 500mg urgently.", "label": "shipment_status"}
+{"id": "TKT-010717", "text": "Order no. 133909 ka refund abhi tak nahi aaya, 15 din ho gaye. This is for patient George Purohit, who needs Atorvastatin 10mg urgently.", "label": "refund"}
+{"id": "TKT-032693", "text": "We placed ord 143843 last week and still no update. Where is the shipment? This is for patient Krishna Choudhry, who needs Montelukast 10mg urgently.", "label": "shipment_status"}
+{"id": "1036396", "text": "Contact person change karna hai records mein. This is for patient Megha Tiwari, who needs Paracetamol 500mg urgently.", "label": "other"}
+{"id": "TKT-031167", "text": "Damaged maal aaya hai ord 143113 mein, replace karo. My email is [EMAIL]", "label": "damaged_goods"}
+{"id": "1060278", "text": "Received my order with broken bottles. Photos attached. This is for patient Yashoda Vaidya, who needs Amoxicillin 250mg urgently.", "label": "damaged_goods"}
+{"id": "1009575", "text": "We ordered Ondansetron 4mg in my order but received something else. This is for patient Sarthak Lal, who needs Levothyroxine 50mcg urgently.", "label": "wrong_item"}
+{"id": "1045830", "text": "Cold chain item in order no. 123853 arrived warm. Insulin cannot be used. This is for patient Theodore Viswanathan, who needs Amlodipine 5mg urgently.", "label": "damaged_goods"}
+{"id": "TKT-092969", "text": "Please share the tracking status for order 163730. Our pharmacy is running low on Azithromycin 500mg. This is for patient Yauvani Bala, who needs Amlodipine 5mg urgently.", "label": "shipment_status"}
+{"id": "1016207", "text": "#112665 का बिल भेज दीजिए। This is for patient Zayan Divan, who needs Cetirizine 10mg urgently.", "label": "invoice"}
+{"id": "1060677", "text": "Please send the GST invoice for order 128651. Call me on [PHONE].", "label": "invoice"}
+{"id": "TKT-023090", "text": "Contact person change karna hai records mein. This is for patient Vritti Baria, who needs Salbutamol inhaler urgently.", "label": "other"}
+{"id": "TKT-043711", "text": "Invoice amount for order 146418 does not match the PO. Call me on [PHONE].", "label": "invoice"}
+{"id": "TKT-059497", "text": "Can we change our delivery address for future orders? This is for patient Zehaan Bansal, who needs Montelukast 10mg urgently.", "label": "other"}
+{"id": "TKT-042636", "text": "What is the status of my order? The tracking page shows nothing. This is for patient Kala Patla, who needs Cetirizine 10mg urgently.", "label": "shipment_status"}
+{"id": "TKT-006762", "text": "Damaged maal aaya hai mera order mein, replace karo. This is for patient Inaya Sharaf, who needs Ondansetron 4mg urgently.", "label": "damaged_goods"}
+{"id": "TKT-033564", "text": "Need a corrected invoice for ord 141161, the GSTIN is wrong. This is for patient Sanaya Loyal, who needs Metformin 500mg urgently.", "label": "invoice"}
+{"id": "1056680", "text": "I want to escalate. my order has been a disaster from start to finish. This is for patient Vamakshi Desai, who needs Montelukast 10mg urgently.", "label": "complaint"}
+{"id": "1004174", "text": "What is the status of my order? The tracking page shows nothing. This is for patient Krisha Khosla, who needs Levothyroxine 50mcg urgently.", "label": "shipment_status"}
+{"id": "TKT-117188", "text": "Hello, order 172951 kab aayega? Abhi tak koi update nahi hai. This is for patient Mekhala Morar, who needs Vitamin D3 60K urgently.", "label": "shipment_status"}
+{"id": "TKT-062873", "text": "Do you deliver to Bhopal? We are opening a new branch. This is for patient Balvan Saini, who needs Salbutamol inhaler urgently.", "label": "other"}
+{"id": "TKT-027167", "text": "Delivery bar bar postpone ho rahi hai mera order ki, jaldi karo. This is for patient Irya Nigam, who needs Ondansetron 4mg urgently.", "label": "delivery_delay"}
+{"id": "TKT-081832", "text": "This is the third time I am writing about order no. 161034. Nobody responds. Very poor service. This is for patient Chaman Mallick, who needs Vitamin D3 60K urgently.", "label": "complaint"}
+{"id": "TKT-066548", "text": "We ordered Insulin glargine in order 154338 but received something else. This is for patient Pallavi Banik, who needs Montelukast 10mg urgently.", "label": "wrong_item"}
+{"id": "TKT-063725", "text": "Invoice amount for ML-153419 does not match the PO. This is for patient Manan Som, who needs Insulin glargine urgently.", "label": "invoice"}
+{"id": "TKT-126968", "text": "Order no. 175798 7 din late hai, kya ho raha hai? This is for patient Nathaniel Sama, who needs Azithromycin 500mg urgently.", "label": "delivery_delay"}
+{"id": "TKT-056736", "text": "Delivery for my order keeps getting postponed. Please escalate. This is for patient Mohini Loke, who needs Amlodipine 5mg urgently.", "label": "delivery_delay"}
+{"id": "TKT-094691", "text": "Hi, can you tell me where order no. 164526 is? It was supposed to come by now. This is for patient Krisha Chopra, who needs Montelukast 10mg urgently.", "label": "shipment_status"}
+{"id": "TKT-028588", "text": "Can we change our delivery address for future orders? This is for patient Chaitaly Sood, who needs Ondansetron 4mg urgently.", "label": "other"}
+{"id": "1024979", "text": "Wrong item delivered for order 114824. Please arrange pickup and replacement. This is for patient Balhaar Ravel, who needs Ondansetron 4mg urgently.", "label": "wrong_item"}
+{"id": "TKT-086718", "text": "Wrong item delivered for order 162158. Please arrange pickup and replacement. Call me on [PHONE].", "label": "wrong_item"}
+{"id": "1063102", "text": "Please send the GST invoice for my order. This is for patient Jatin Vyas, who needs Vitamin D3 60K urgently.", "label": "invoice"}
+{"id": "TKT-000239", "text": "Order 128833 is 5 days late. This is unacceptable for medicines. This is for patient Wakeeta Bajwa, who needs Insulin glargine urgently.", "label": "delivery_delay"}
+{"id": "TKT-113472", "text": "I want to escalate. my order has been a disaster from start to finish. This is for patient Mitesh Srinivasan, who needs Azithromycin 500mg urgently.", "label": "complaint"}
+{"id": "1060405", "text": "I want to escalate. order 129550 has been a disaster from start to finish. This is for patient Matthew Kata, who needs ORS sachets urgently.", "label": "complaint"}
+{"id": "TKT-057214", "text": "#150630 is 4 days late. This is unacceptable for medicines. This is for patient Hiral Bala, who needs Montelukast 10mg urgently.", "label": "delivery_delay"}
+{"id": "1025358", "text": "Order no. 114804 के बारे में तीसरी बार शिकायत कर रहा हूँ। This is for patient Tanish Das, who needs Pantoprazole 40mg urgently.", "label": "complaint"}
+{"id": "TKT-092244", "text": "Delivery bar bar postpone ho rahi hai order 163555 ki, jaldi karo. This is for patient Abhiram Sanghvi, who needs Amoxicillin 250mg urgently.", "label": "delivery_delay"}
+{"id": "TKT-088467", "text": "Teesri baar likh raha hoon mera order ke baare mein, koi jawab nahi deta. This is for patient Banjeet Tella, who needs Cetirizine 10mg urgently.", "label": "complaint"}
+{"id": "TKT-117525", "text": "Do you deliver to Kolkata? We are opening a new branch. This is for patient Rajeshri Ganesh, who needs Ondansetron 4mg urgently.", "label": "other"}
+{"id": "TKT-060937", "text": "Order no. 154480 is 4 days late. This is unacceptable for medicines. This is for patient Darika Chaudhuri, who needs Salbutamol inhaler urgently.", "label": "delivery_delay"}
+{"id": "TKT-098427", "text": "Delivery bar bar postpone ho rahi hai mera order ki, jaldi karo. This is for patient Brijesh Balasubramanian, who needs Azithromycin 500mg urgently.", "label": "delivery_delay"}
+{"id": "TKT-114681", "text": "Received ML-172544 with broken bottles. Photos attached. This is for patient Vaishnavi Mutti, who needs Salbutamol inhaler urgently.", "label": "damaged_goods"}
+{"id": "TKT-117558", "text": "Box for #172675 arrived crushed. 3 strips of Ondansetron 4mg are damaged. This is for patient Advik Ramakrishnan, who needs Salbutamol inhaler urgently.", "label": "damaged_goods"}
+{"id": "TKT-071553", "text": "Requesting a refund for ML-155724, the Amlodipine 5mg was expired on arrival. My email is [EMAIL]", "label": "refund"}
+{"id": "1035504", "text": "Teesri baar likh raha hoon ML-119684 ke baare mein, koi jawab nahi deta. My email is [EMAIL]", "label": "complaint"}
+{"id": "TKT-016521", "text": "We ordered Pantoprazole 40mg in my order but received something else. This is for patient Daniel Bora, who needs Azithromycin 500mg urgently.", "label": "wrong_item"}
+{"id": "TKT-030921", "text": "Box for order 141147 arrived crushed. 8 strips of Paracetamol 500mg are damaged.", "label": "damaged_goods"}
+{"id": "1003170", "text": "Invoice amount for #108894 does not match the PO. This is for patient Nitesh Bumb, who needs Amlodipine 5mg urgently.", "label": "invoice"}
+{"id": "1011196", "text": "ऑर्डर मेरा ऑर्डर 4 दिन देर से है। जल्दी भेजिए। This is for patient Bhanumati Kata, who needs ORS sachets urgently.", "label": "delivery_delay"}
+{"id": "TKT-087111", "text": "मेरा ऑर्डर में गलत दवाई आई है। Call me on [PHONE].", "label": "wrong_item"}
+{"id": "1054657", "text": "Naya branch khol rahe hain Indore mein, wahan delivery hogi? My email is [EMAIL]", "label": "other"}
+{"id": "TKT-100707", "text": "What is the status of #166189? The tracking page shows nothing. This is for patient Aarnav Contractor, who needs Amlodipine 5mg urgently.", "label": "shipment_status"}
+{"id": "1045522", "text": "Invoice mein amount galat hai order no. 125036 ka.", "label": "invoice"}
+{"id": "TKT-126455", "text": "What is the status of order no. 176842? The tracking page shows nothing. This is for patient Siddharth Soman, who needs Cetirizine 10mg urgently.", "label": "shipment_status"}
+{"id": "1022529", "text": "What is the status of my order? The tracking page shows nothing. This is for patient Barkha Thaman, who needs Insulin glargine urgently.", "label": "shipment_status"}
+{"id": "TKT-055351", "text": "Bahut kharab service hai, mera order ka koi solution nahi. This is for patient Eesha Sekhon, who needs Levothyroxine 50mcg urgently.", "label": "complaint"}
+{"id": "1041926", "text": "#121628 ka refund abhi tak nahi aaya, 15 din ho gaye. My email is [EMAIL]", "label": "refund"}
+{"id": "TKT-054349", "text": "Order no. 152025 mein galat dawai aayi hai, Vitamin D3 60K mangaya tha. Call me on [PHONE].", "label": "wrong_item"}
+{"id": "TKT-074374", "text": "Please share the tracking status for my order. Our pharmacy is running low on Insulin glargine. My email is [EMAIL]", "label": "shipment_status"}
+{"id": "TKT-054133", "text": "We ordered ORS sachets in order no. 149449 but received something else.", "label": "wrong_item"}
+{"id": "1048712", "text": "Requesting a refund for my order, the Insulin glargine was expired on arrival. This is for patient Baghyawati Gera, who needs Amoxicillin 250mg urgently.", "label": "refund"}
+{"id": "1044794", "text": "Requesting a refund for ord 124569, the ORS sachets was expired on arrival. Call me on [PHONE].", "label": "refund"}
+{"id": "TKT-066463", "text": "Your delivery person was rude when delivering my order. This is for patient Damyanti Mand, who needs Salbutamol inhaler urgently.", "label": "complaint"}
+{"id": "1001476", "text": "Mera order 2 din late hai, kya ho raha hai? This is for patient Tara Issac, who needs Ondansetron 4mg urgently.", "label": "delivery_delay"}
+{"id": "1004916", "text": "We returned the items from #107824 two weeks ago. When will we get the refund? This is for patient Vivaan Ghose, who needs Atorvastatin 10mg urgently.", "label": "refund"}
+{"id": "TKT-033720", "text": "मेरा ऑर्डर के बारे में तीसरी बार शिकायत कर रहा हूँ। This is for patient Ayaan Kota, who needs ORS sachets urgently.", "label": "complaint"}
+{"id": "1005636", "text": "Order no. 106995 has the wrong strength of Vitamin D3 60K. Call me on [PHONE].", "label": "wrong_item"}
+{"id": "1004368", "text": "Wrong item bheja hai order 107330 mein. Call me on [PHONE].", "label": "wrong_item"}
+{"id": "TKT-041904", "text": "Your delivery person was rude when delivering order no. 146007. Patient name: Ojas Dhillon.", "label": "complaint"}
+{"id": "TKT-073201", "text": "Invoice amount for order 156104 does not match the PO. This is for patient Advaith Patla, who needs Amoxicillin 250mg urgently.", "label": "invoice"}
+{"id": "1013658", "text": "Can we change our delivery address for future orders? This is for patient Kamya Narayanan, who needs Atorvastatin 10mg urgently.", "label": "other"}
+{"id": "TKT-065520", "text": "Requesting a refund for #153406, the Atorvastatin 10mg was expired on arrival.", "label": "refund"}
+{"id": "TKT-000405", "text": "Invoice amount for my order does not match the PO. This is for patient Mohini Kade, who needs Pantoprazole 40mg urgently.", "label": "invoice"}
+{"id": "TKT-097377", "text": "We placed my order last week and still no update. Where is the shipment? This is for patient Ethan Sagar, who needs Paracetamol 500mg urgently.", "label": "shipment_status"}
+{"id": "TKT-119198", "text": "Box for order no. 175212 arrived crushed. 6 strips of Pantoprazole 40mg are damaged. Call me on [PHONE].", "label": "damaged_goods"}
+{"id": "1032159", "text": "Mera order ka box toota hua aaya, Metformin 500mg kharab ho gayi. Call me on [PHONE].", "label": "damaged_goods"}
+{"id": "TKT-022923", "text": "ML-138201 के बारे में तीसरी बार शिकायत कर रहा हूँ। This is for patient Devansh Loke, who needs Montelukast 10mg urgently.", "label": "complaint"}
+{"id": "TKT-008350", "text": "We placed order no. 133930 last week and still no update. Where is the shipment? This is for patient Praneel Balasubramanian, who needs Amoxicillin 250mg urgently.", "label": "shipment_status"}
+{"id": "TKT-022996", "text": "Hi, can you tell me where my order is? It was supposed to come by now. This is for patient Krish Pillai, who needs Paracetamol 500mg urgently.", "label": "shipment_status"}
+{"id": "TKT-093227", "text": "Delivery of my order was promised for Monday, it is now 7 days late. This is for patient Warhi Luthra, who needs Amoxicillin 250mg urgently.", "label": "delivery_delay"}
+{"id": "TKT-014267", "text": "We ordered Metformin 500mg in #135635 but received something else. This is for patient Viraj Barad, who needs Cetirizine 10mg urgently.", "label": "wrong_item"}
+{"id": "TKT-048699", "text": "Need a corrected invoice for ML-147267, the GSTIN is wrong. This is for patient Qushi Doshi, who needs Vitamin D3 60K urgently.", "label": "invoice"}
+{"id": "TKT-028449", "text": "Invoice amount for my order does not match the PO. This is for patient Oviya Johal, who needs Levothyroxine 50mcg urgently.", "label": "invoice"}
+{"id": "TKT-028294", "text": "Invoice mein amount galat hai order no. 139956 ka. This is for patient Warda Prashad, who needs Paracetamol 500mg urgently.", "label": "invoice"}
+{"id": "TKT-084333", "text": "Bahut kharab service hai, ML-161802 ka koi solution nahi. This is for patient Amol Keer, who needs Ondansetron 4mg urgently.", "label": "complaint"}
+{"id": "TKT-002600", "text": "Your delivery person was rude when delivering order no. 132628. My email is [EMAIL]", "label": "complaint"}
+{"id": "1040935", "text": "Delivery for ord 120139 keeps getting postponed. Please escalate. This is for patient Diya Nagarajan, who needs Ondansetron 4mg urgently.", "label": "delivery_delay"}
+{"id": "TKT-004208", "text": "Please send the GST invoice for ML-132783. This is for patient Dayita Behl, who needs Levothyroxine 50mcg urgently.", "label": "invoice"}
+{"id": "TKT-076679", "text": "Requesting a refund for my order, the Amlodipine 5mg was expired on arrival. This is for patient Samarth Gulati, who needs Ondansetron 4mg urgently.", "label": "refund"}
+{"id": "TKT-097968", "text": "Naya branch khol rahe hain Nagpur mein, wahan delivery hogi? This is for patient Ganga Chauhan, who needs Salbutamol inhaler urgently.", "label": "other"}
+{"id": "1029042", "text": "Please send the GST invoice for order 117909. This is for patient Osha Patla, who needs Insulin glargine urgently.", "label": "invoice"}
+{"id": "TKT-054459", "text": "Box for order no. 152203 arrived crushed. 16 strips of Atorvastatin 10mg are damaged. Call me on [PHONE].", "label": "damaged_goods"}
+{"id": "TKT-105559", "text": "Delivery for order no. 169268 keeps getting postponed. Please escalate. This is for patient George Kade, who needs Paracetamol 500mg urgently.", "label": "delivery_delay"}
+{"id": "1015899", "text": "Please share the tracking status for my order. Our pharmacy is running low on Ondansetron 4mg. This is for patient Advik Pingle, who needs Ondansetron 4mg urgently.", "label": "shipment_status"}
+{"id": "1048889", "text": "Ord 124769 mein galat dawai aayi hai, Insulin glargine mangaya tha. Call me on [PHONE].", "label": "wrong_item"}
+{"id": "TKT-095731", "text": "Please send the GST invoice for order no. 165591. This is for patient Kashish Tak, who needs Metformin 500mg urgently.", "label": "invoice"}
+{"id": "1042548", "text": "Delivery of order 122813 was promised for Monday, it is now 5 days late. This is for patient Yauvani Mital, who needs Azithromycin 500mg urgently.", "label": "delivery_delay"}
+{"id": "1026485", "text": "Order no. 116781 is 7 days late. This is unacceptable for medicines. My email is [EMAIL]", "label": "delivery_delay"}
+{"id": "TKT-009313", "text": "Hi, can you tell me where my order is? It was supposed to come by now. This is for patient Zilmil Sarkar, who needs Cetirizine 10mg urgently.", "label": "shipment_status"}
+{"id": "1055988", "text": "Naya branch khol rahe hain Lucknow mein, wahan delivery hogi? My email is [EMAIL]", "label": "other"}
+{"id": "TKT-121911", "text": "#177171 is 9 days late. This is unacceptable for medicines. This is for patient Varenya Warrior, who needs Pantoprazole 40mg urgently.", "label": "delivery_delay"}
+{"id": "TKT-019452", "text": "My order has the wrong strength of Metformin 500mg. This is for patient Rachita Deep, who needs Metformin 500mg urgently.", "label": "wrong_item"}
+{"id": "TKT-071128", "text": "Refund kab milega mera order ka? Account mein kuch nahi aaya. This is for patient Nitara Lanka, who needs ORS sachets urgently.", "label": "refund"}
+{"id": "TKT-029514", "text": "Requesting a refund for #141663, the Pantoprazole 40mg was expired on arrival. This is for patient Rushil Ganguly, who needs Amoxicillin 250mg urgently.", "label": "refund"}
+{"id": "1042222", "text": "My order has the wrong strength of Levothyroxine 50mcg. Patient name: Brijesh Ghosh.", "label": "wrong_item"}
+{"id": "TKT-055431", "text": "Mera order ka refund abhi tak nahi aaya, 15 din ho gaye. This is for patient Vasudha Amble, who needs Azithromycin 500mg urgently.", "label": "refund"}
+{"id": "1008067", "text": "Invoice mein amount galat hai ord 108101 ka. My email is [EMAIL]", "label": "invoice"}
+{"id": "1041997", "text": "क्या आप Kolkata में डिलीवरी करते हैं? This is for patient Abeer Doctor, who needs Montelukast 10mg urgently.", "label": "other"}
+{"id": "TKT-039436", "text": "Box for order 142776 arrived crushed. 10 strips of Amoxicillin 250mg are damaged. This is for patient Bakhshi Nazareth, who needs Amoxicillin 250mg urgently.", "label": "damaged_goods"}
+{"id": "TKT-040387", "text": "ML-143945 mein galat dawai aayi hai, Ondansetron 4mg mangaya tha.", "label": "wrong_item"}
+{"id": "TKT-068892", "text": "Delivery of order 156499 was promised for Monday, it is now 2 days late. This is for patient Vedika Bhakta, who needs Vitamin D3 60K urgently.", "label": "delivery_delay"}
+{"id": "TKT-051996", "text": "My order is 4 days late. This is unacceptable for medicines. This is for patient Warinder Savant, who needs ORS sachets urgently.", "label": "delivery_delay"}
+{"id": "TKT-105050", "text": "Please share the tracking status for my order. Our pharmacy is running low on Insulin glargine. This is for patient Chakrika Zachariah, who needs Metformin 500mg urgently.", "label": "shipment_status"}
+{"id": "TKT-096502", "text": "Please share the tracking status for order 167516. Our pharmacy is running low on Azithromycin 500mg. This is for patient Vedhika Raj, who needs Paracetamol 500mg urgently.", "label": "shipment_status"}
+{"id": "TKT-052071", "text": "We placed my order last week and still no update. Where is the shipment? This is for patient Thomas Chaudhari, who needs Salbutamol inhaler urgently.", "label": "shipment_status"}
+{"id": "1030423", "text": "Do you deliver to Bhopal? We are opening a new branch. My email is [EMAIL]", "label": "other"}
+{"id": "TKT-000507", "text": "Contact person change karna hai records mein. This is for patient Aadhya Dixit, who needs Pantoprazole 40mg urgently.", "label": "other"}
+{"id": "1026856", "text": "We ordered Metformin 500mg in ML-115563 but received something else. This is for patient Ira Dutta, who needs Azithromycin 500mg urgently.", "label": "wrong_item"}
+{"id": "1028659", "text": "Your delivery person was rude when delivering order no. 115679. This is for patient Adweta Ahluwalia, who needs Azithromycin 500mg urgently.", "label": "complaint"}
+{"id": "TKT-054009", "text": "Naya branch khol rahe hain Bengaluru mein, wahan delivery hogi? My email is [EMAIL]", "label": "other"}
+{"id": "TKT-060535", "text": "Box for ord 153610 arrived crushed. 13 strips of Vitamin D3 60K are damaged.", "label": "damaged_goods"}
+{"id": "TKT-057994", "text": "Please share the tracking status for ML-150724. Our pharmacy is running low on Amoxicillin 250mg. This is for patient Jasmit Sood, who needs Cetirizine 10mg urgently.", "label": "shipment_status"}
+{"id": "TKT-116903", "text": "Ord 173699 के बारे में तीसरी बार शिकायत कर रहा हूँ। This is for patient Oviya Bali, who needs Salbutamol inhaler urgently.", "label": "complaint"}
+{"id": "TKT-124314", "text": "We placed my order last week and still no update. Where is the shipment? This is for patient Leela Soman, who needs Metformin 500mg urgently.", "label": "shipment_status"}
+{"id": "TKT-006269", "text": "Delivery for my order keeps getting postponed. Please escalate. This is for patient Rushil Oza, who needs Metformin 500mg urgently.", "label": "delivery_delay"}
+{"id": "TKT-106252", "text": "Delivery of my order was promised for Monday, it is now 8 days late. This is for patient Anya Narula, who needs Amoxicillin 250mg urgently.", "label": "delivery_delay"}
+{"id": "1011490", "text": "Ord 108912 is 9 days late. This is unacceptable for medicines.", "label": "delivery_delay"}
+{"id": "1057876", "text": "Damaged maal aaya hai mera order mein, replace karo. This is for patient Tanveer Kunda, who needs Levothyroxine 50mcg urgently.", "label": "damaged_goods"}
+{"id": "1047479", "text": "We ordered Azithromycin 500mg in #124269 but received something else. Call me on [PHONE].", "label": "wrong_item"}
+{"id": "TKT-030330", "text": "Contact person change karna hai records mein. This is for patient Yashoda Chad, who needs Cetirizine 10mg urgently.", "label": "other"}
+{"id": "TKT-059824", "text": "#154084 ka box toota hua aaya, Atorvastatin 10mg kharab ho gayi. My email is [EMAIL]", "label": "damaged_goods"}
+{"id": "TKT-005213", "text": "Wrong item bheja hai mera order mein. This is for patient Elijah Uppal, who needs ORS sachets urgently.", "label": "wrong_item"}
+{"id": "1031505", "text": "Hi, can you tell me where my order is? It was supposed to come by now. This is for patient Triveni Lala, who needs Atorvastatin 10mg urgently.", "label": "shipment_status"}
+{"id": "TKT-065138", "text": "Ord 155972 is 6 days late. This is unacceptable for medicines. My email is [EMAIL]", "label": "delivery_delay"}
+{"id": "1047603", "text": "This is the third time I am writing about ML-125068. Nobody responds. Very poor service. This is for patient Chakrika Char, who needs Pantoprazole 40mg urgently.", "label": "complaint"}
+{"id": "1015011", "text": "Requesting a refund for order no. 111531, the Amoxicillin 250mg was expired on arrival. Call me on [PHONE].", "label": "refund"}
+{"id": "TKT-090099", "text": "Please send the GST invoice for my order. This is for patient Chanchal Choudhry, who needs Insulin glargine urgently.", "label": "invoice"}
+{"id": "TKT-041500", "text": "We ordered Vitamin D3 60K in order no. 145471 but received something else. This is for patient Jyoti Pingle, who needs Cetirizine 10mg urgently.", "label": "wrong_item"}
+{"id": "TKT-000436", "text": "Requesting a refund for #129031, the Vitamin D3 60K was expired on arrival. Call me on [PHONE].", "label": "refund"}
+{"id": "TKT-096107", "text": "क्या आप Bengaluru में डिलीवरी करते हैं?", "label": "other"}
+{"id": "TKT-106442", "text": "Invoice mein amount galat hai order 169530 ka. This is for patient Kamala Dhar, who needs Amlodipine 5mg urgently.", "label": "invoice"}
+{"id": "TKT-110216", "text": "Order 170584 ka box toota hua aaya, Vitamin D3 60K kharab ho gayi.", "label": "damaged_goods"}
+{"id": "1046564", "text": "Ord 124791 में गलत दवाई आई है। My email is [EMAIL]", "label": "wrong_item"}
+{"id": "TKT-123268", "text": "We ordered Atorvastatin 10mg in my order but received something else. Call me on [PHONE].", "label": "wrong_item"}
+{"id": "TKT-118685", "text": "Delivery for my order keeps getting postponed. Please escalate. This is for patient Adya Batta, who needs Ondansetron 4mg urgently.", "label": "delivery_delay"}
+{"id": "TKT-007324", "text": "Invoice mein amount galat hai mera order ka. This is for patient Kabir Nayak, who needs Vitamin D3 60K urgently.", "label": "invoice"}
+{"id": "1027173", "text": "Refund kab milega order no. 115434 ka? Account mein kuch nahi aaya. This is for patient Devika Chokshi, who needs Ondansetron 4mg urgently.", "label": "refund"}
+{"id": "1053996", "text": "#124983 का रिफंड अभी तक नहीं मिला है। This is for patient Zaitra Pant, who needs Levothyroxine 50mcg urgently.", "label": "refund"}
+{"id": "TKT-089230", "text": "Order no. 163367 3 din late hai, kya ho raha hai? This is for patient Nilima Sarkar, who needs Atorvastatin 10mg urgently.", "label": "delivery_delay"}
+{"id": "TKT-045431", "text": "Requesting a refund for ord 146027, the Ondansetron 4mg was expired on arrival. Call me on [PHONE].", "label": "refund"}
+{"id": "1018959", "text": "We returned the items from #112414 two weeks ago. When will we get the refund? This is for patient Devika Suri, who needs ORS sachets urgently.", "label": "refund"}
+{"id": "TKT-065285", "text": "Cold chain item in my order arrived warm. Insulin cannot be used. This is for patient Eshana Pant, who needs Metformin 500mg urgently.", "label": "damaged_goods"}
+{"id": "1045349", "text": "We ordered Atorvastatin 10mg in order 121535 but received something else.", "label": "wrong_item"}
+{"id": "1037199", "text": "Invoice mein amount galat hai order 121959 ka. This is for patient Diya Divan, who needs Insulin glargine urgently.", "label": "invoice"}
+{"id": "TKT-008819", "text": "Order no. 131774 का रिफंड अभी तक नहीं मिला है। This is for patient Wriddhish Kata, who needs Azithromycin 500mg urgently.", "label": "refund"}
+{"id": "TKT-028910", "text": "Do you deliver to Gurugram? We are opening a new branch. My email is [EMAIL]", "label": "other"}
+{"id": "TKT-067528", "text": "I want to escalate. ML-156827 has been a disaster from start to finish. This is for patient Ishita Gola, who needs Montelukast 10mg urgently.", "label": "complaint"}
+{"id": "1005395", "text": "Delivery of #107042 was promised for Monday, it is now 8 days late. My email is [EMAIL]", "label": "delivery_delay"}
+{"id": "TKT-054705", "text": "Contact person change karna hai records mein. This is for patient Advik Pandit, who needs Pantoprazole 40mg urgently.", "label": "other"}
+{"id": "1047319", "text": "Refund for my order still not credited. Please check. This is for patient Kala Patla, who needs Vitamin D3 60K urgently.", "label": "refund"}
+{"id": "TKT-073274", "text": "नमस्ते, मेरा ऑर्डर कहाँ है? अभी तक नहीं पहुँचा। This is for patient Manthan Warrior, who needs Atorvastatin 10mg urgently.", "label": "shipment_status"}
+{"id": "TKT-128083", "text": "Wrong item bheja hai mera order mein. This is for patient Amaira Kuruvilla, who needs Atorvastatin 10mg urgently.", "label": "wrong_item"}
+{"id": "TKT-017598", "text": "I want to escalate. order no. 135397 has been a disaster from start to finish.", "label": "complaint"}
+{"id": "TKT-125282", "text": "Delivery for order 176589 keeps getting postponed. Please escalate. This is for patient Zaid Bandi, who needs Montelukast 10mg urgently.", "label": "delivery_delay"}
+{"id": "TKT-000938", "text": "Box for order no. 128741 arrived crushed. 20 strips of Paracetamol 500mg are damaged.", "label": "damaged_goods"}
+{"id": "1010045", "text": "Naya branch khol rahe hain Surat mein, wahan delivery hogi?", "label": "other"}
+{"id": "TKT-109370", "text": "Refund kab milega #171338 ka? Account mein kuch nahi aaya. This is for patient Sathvik Sarraf, who needs Levothyroxine 50mcg urgently.", "label": "refund"}
+{"id": "TKT-097746", "text": "ML-166735 ka invoice bhej do please, GST wala. This is for patient Lakshit Doctor, who needs Azithromycin 500mg urgently.", "label": "invoice"}
+{"id": "TKT-044407", "text": "Order no. 145160 के बारे में तीसरी बार शिकायत कर रहा हूँ। This is for patient Owen Sekhon, who needs Montelukast 10mg urgently.", "label": "complaint"}
+{"id": "TKT-010820", "text": "Mera order 5 din late hai, kya ho raha hai? This is for patient Chanakya Kapur, who needs Pantoprazole 40mg urgently.", "label": "delivery_delay"}
+{"id": "TKT-048950", "text": "Requesting a refund for my order, the Ondansetron 4mg was expired on arrival.", "label": "refund"}
+{"id": "TKT-107703", "text": "Cold chain item in my order arrived warm. Insulin cannot be used. This is for patient Faras Kari, who needs Vitamin D3 60K urgently.", "label": "damaged_goods"}
+{"id": "TKT-049990", "text": "Order no. 147866 ka box toota hua aaya, Metformin 500mg kharab ho gayi.", "label": "damaged_goods"}
+{"id": "TKT-098471", "text": "Box for ML-168330 arrived crushed. 20 strips of Metformin 500mg are damaged.", "label": "damaged_goods"}
+{"id": "TKT-002459", "text": "Delivery of ord 132954 was promised for Monday, it is now 6 days late. Call me on [PHONE].", "label": "delivery_delay"}
+{"id": "TKT-106523", "text": "Refund for ML-168682 still not credited. Please check. This is for patient Ansh Kamdar, who needs Salbutamol inhaler urgently.", "label": "refund"}
+{"id": "1046385", "text": "We ordered Atorvastatin 10mg in my order but received something else. My email is [EMAIL]", "label": "wrong_item"}
+{"id": "TKT-059118", "text": "Bhai mera order ka status batao please, stock khatam ho raha hai. Call me on [PHONE].", "label": "shipment_status"}
+{"id": "TKT-036217", "text": "Refund for my order still not credited. Please check. This is for patient Zashil Brahmbhatt, who needs Montelukast 10mg urgently.", "label": "refund"}
+{"id": "1045390", "text": "ML-124039 mein galat dawai aayi hai, Azithromycin 500mg mangaya tha.", "label": "wrong_item"}
+{"id": "TKT-062160", "text": "Can we change our delivery address for future orders? This is for patient Ishita Golla, who needs Cetirizine 10mg urgently.", "label": "other"}
+{"id": "TKT-088634", "text": "Hi, can you tell me where order 163868 is? It was supposed to come by now. This is for patient Gauri Tandon, who needs Insulin glargine urgently.", "label": "shipment_status"}
+{"id": "TKT-104860", "text": "Order no. 170816 has the wrong strength of Metformin 500mg. This is for patient Anamika Shenoy, who needs Insulin glargine urgently.", "label": "wrong_item"}
+{"id": "TKT-088406", "text": "Delivery bar bar postpone ho rahi hai mera order ki, jaldi karo. This is for patient Varenya Bose, who needs Salbutamol inhaler urgently.", "label": "delivery_delay"}
+{"id": "TKT-100418", "text": "#169051 has the wrong strength of Amlodipine 5mg. My email is [EMAIL]", "label": "wrong_item"}
+{"id": "TKT-121279", "text": "Mera order ka box toota hua aaya, Insulin glargine kharab ho gayi.", "label": "damaged_goods"}
+{"id": "TKT-039532", "text": "Damaged maal aaya hai mera order mein, replace karo. My email is [EMAIL]", "label": "damaged_goods"}
+{"id": "1055320", "text": "Mera order ka invoice bhej do please, GST wala.", "label": "invoice"}
+{"id": "TKT-096572", "text": "Bhai mera order ka status batao please, stock khatam ho raha hai. This is for patient Damini Srinivasan, who needs Pantoprazole 40mg urgently.", "label": "shipment_status"}
+{"id": "TKT-031780", "text": "क्या आप Delhi में डिलीवरी करते हैं? Call me on [PHONE].", "label": "other"}
+{"id": "1004312", "text": "We ordered Levothyroxine 50mcg in my order but received something else. This is for patient Lopa Sridhar, who needs Atorvastatin 10mg urgently.", "label": "wrong_item"}
+{"id": "1015207", "text": "ऑर्डर order no. 110008 6 दिन देर से है। जल्दी भेजिए। Call me on [PHONE].", "label": "delivery_delay"}
+{"id": "TKT-016360", "text": "कृपया मेरा ऑर्डर की स्थिति बताइए। दवाई की ज़रूरत है। This is for patient Yug Joshi, who needs Paracetamol 500mg urgently.", "label": "shipment_status"}
+{"id": "1000326", "text": "This is the third time I am writing about my order. Nobody responds. Very poor service. This is for patient Aarnav Das, who needs Salbutamol inhaler urgently.", "label": "complaint"}
+{"id": "1011019", "text": "Your delivery person was rude when delivering order no. 109043. This is for patient Niharika Radhakrishnan, who needs Salbutamol inhaler urgently.", "label": "complaint"}
+{"id": "TKT-004293", "text": "Box for my order arrived crushed. 9 strips of Amlodipine 5mg are damaged.", "label": "damaged_goods"}
+{"id": "1022912", "text": "Teesri baar likh raha hoon ML-115323 ke baare mein, koi jawab nahi deta. Call me on [PHONE].", "label": "complaint"}
+{"id": "TKT-009214", "text": "Order no. 134170 mein galat dawai aayi hai, Montelukast 10mg mangaya tha. This is for patient Ekbal Guha, who needs Vitamin D3 60K urgently.", "label": "wrong_item"}
+{"id": "TKT-035182", "text": "Delivery of #143620 was promised for Monday, it is now 4 days late. This is for patient Jonathan Narula, who needs Metformin 500mg urgently.", "label": "delivery_delay"}
+{"id": "TKT-058127", "text": "Mera order mein galat dawai aayi hai, Salbutamol inhaler mangaya tha. Call me on [PHONE].", "label": "wrong_item"}
+{"id": "TKT-078045", "text": "Naya branch khol rahe hain Kanpur mein, wahan delivery hogi? My email is [EMAIL]", "label": "other"}
+{"id": "1038012", "text": "Hello, mera order kab aayega? Abhi tak koi update nahi hai. This is for patient Joshua Saini, who needs Vitamin D3 60K urgently.", "label": "shipment_status"}
+{"id": "TKT-092356", "text": "Order 165246 ka box toota hua aaya, Azithromycin 500mg kharab ho gayi. Call me on [PHONE].", "label": "damaged_goods"}
+{"id": "1044928", "text": "Your delivery person was rude when delivering my order. This is for patient Nihal Kapadia, who needs Montelukast 10mg urgently.", "label": "complaint"}
+{"id": "1031656", "text": "मेरा ऑर्डर के बारे में तीसरी बार शिकायत कर रहा हूँ। This is for patient Ansh Majumdar, who needs Montelukast 10mg urgently.", "label": "complaint"}
+{"id": "TKT-123424", "text": "This is the third time I am writing about my order. Nobody responds. Very poor service. This is for patient Bhavya D’Alia, who needs Montelukast 10mg urgently.", "label": "complaint"}
+{"id": "1020362", "text": "Cold chain item in my order arrived warm. Insulin cannot be used. This is for patient Xiti Rege, who needs Amlodipine 5mg urgently.", "label": "damaged_goods"}
+{"id": "1035586", "text": "We ordered Azithromycin 500mg in ML-117509 but received something else. This is for patient Shivansh Divan, who needs Azithromycin 500mg urgently.", "label": "wrong_item"}
+{"id": "TKT-097516", "text": "Wrong item bheja hai ML-166324 mein. This is for patient Jack Bakshi, who needs Azithromycin 500mg urgently.", "label": "wrong_item"}
+{"id": "TKT-124528", "text": "Can we change our delivery address for future orders? This is for patient Jatin Vohra, who needs Vitamin D3 60K urgently.", "label": "other"}
+{"id": "TKT-093696", "text": "Refund for my order still not credited. Please check. This is for patient Tejas Bumb, who needs Montelukast 10mg urgently.", "label": "refund"}
+{"id": "TKT-054863", "text": "Mera order ka invoice bhej do please, GST wala. This is for patient Chaitaly Nagar, who needs ORS sachets urgently.", "label": "invoice"}
+{"id": "TKT-000877", "text": "Requesting a refund for my order, the Vitamin D3 60K was expired on arrival. This is for patient Dalaja Khalsa, who needs Azithromycin 500mg urgently.", "label": "refund"}
+{"id": "1041145", "text": "Bhai order no. 120195 ka status batao please, stock khatam ho raha hai. This is for patient Ayush Dube, who needs Azithromycin 500mg urgently.", "label": "shipment_status"}
+{"id": "1017403", "text": "Box for ML-113708 arrived crushed. 5 strips of Atorvastatin 10mg are damaged.", "label": "damaged_goods"}
+{"id": "TKT-100812", "text": "Mera order ka refund abhi tak nahi aaya, 15 din ho gaye. This is for patient Vansha Sachdeva, who needs Salbutamol inhaler urgently.", "label": "refund"}
+{"id": "TKT-079334", "text": "क्या आप Kanpur में डिलीवरी करते हैं?", "label": "other"}
+{"id": "TKT-098218", "text": "Delivery of ML-164597 was promised for Monday, it is now 7 days late.", "label": "delivery_delay"}
+{"id": "1016001", "text": "Do you deliver to Chennai? We are opening a new branch. My email is [EMAIL]", "label": "other"}
+{"id": "TKT-104781", "text": "Refund kab milega mera order ka? Account mein kuch nahi aaya. This is for patient Vincent Suri, who needs Vitamin D3 60K urgently.", "label": "refund"}
+{"id": "TKT-022976", "text": "Order 138486 के बारे में तीसरी बार शिकायत कर रहा हूँ। This is for patient Radhika Ramesh, who needs Insulin glargine urgently.", "label": "complaint"}
+{"id": "1016379", "text": "Refund for my order still not credited. Please check. This is for patient Leena Nagi, who needs Salbutamol inhaler urgently.", "label": "refund"}
+{"id": "TKT-034852", "text": "Order no. 143187 ka refund abhi tak nahi aaya, 15 din ho gaye. This is for patient Lakshmi Maharaj, who needs Paracetamol 500mg urgently.", "label": "refund"}
+{"id": "TKT-054443", "text": "Order no. 151612 का बिल भेज दीजिए। This is for patient Eta Kari, who needs Vitamin D3 60K urgently.", "label": "invoice"}
+{"id": "TKT-035961", "text": "Naya branch khol rahe hain Hyderabad mein, wahan delivery hogi? This is for patient Ishanvi Rau, who needs Paracetamol 500mg urgently.", "label": "other"}
+{"id": "1062111", "text": "Requesting a refund for order 129349, the Levothyroxine 50mcg was expired on arrival. My email is [EMAIL]", "label": "refund"}
+{"id": "1024356", "text": "What is the status of ML-114514? The tracking page shows nothing. This is for patient Jonathan Narayan, who needs Atorvastatin 10mg urgently.", "label": "shipment_status"}
+{"id": "TKT-015773", "text": "Delivery bar bar postpone ho rahi hai mera order ki, jaldi karo. This is for patient Vedant Bhalla, who needs Insulin glargine urgently.", "label": "delivery_delay"}
+{"id": "1038449", "text": "Do you deliver to Lucknow? We are opening a new branch. This is for patient Urvashi Kapur, who needs Paracetamol 500mg urgently.", "label": "other"}
+{"id": "TKT-041814", "text": "Mera order mein galat dawai aayi hai, Amoxicillin 250mg mangaya tha. This is for patient Noah Manda, who needs Levothyroxine 50mcg urgently.", "label": "wrong_item"}
+{"id": "1028088", "text": "Invoice amount for order 116302 does not match the PO. This is for patient Ladli Vyas, who needs Cetirizine 10mg urgently.", "label": "invoice"}
+{"id": "TKT-020417", "text": "I want to escalate. my order has been a disaster from start to finish. This is for patient Yug Golla, who needs Metformin 500mg urgently.", "label": "complaint"}
+{"id": "1042920", "text": "Box for #121894 arrived crushed. 6 strips of Atorvastatin 10mg are damaged. This is for patient Anmol Dey, who needs Pantoprazole 40mg urgently.", "label": "damaged_goods"}
+{"id": "TKT-039773", "text": "Box for order no. 143242 arrived crushed. 15 strips of Azithromycin 500mg are damaged. Call me on [PHONE].", "label": "damaged_goods"}
+{"id": "TKT-073161", "text": "We returned the items from my order two weeks ago. When will we get the refund? This is for patient Aarav Ghose, who needs Montelukast 10mg urgently.", "label": "refund"}
+{"id": "TKT-015518", "text": "क्या आप Surat में डिलीवरी करते हैं? This is for patient Jackson Din, who needs Amoxicillin 250mg urgently.", "label": "other"}
+{"id": "TKT-086540", "text": "We ordered Azithromycin 500mg in my order but received something else. This is for patient Hemang Lal, who needs Insulin glargine urgently.", "label": "wrong_item"}
+{"id": "TKT-120514", "text": "Please update our contact person in your records. This is for patient Harinakshi Balan, who needs Atorvastatin 10mg urgently.", "label": "other"}
+{"id": "1061401", "text": "Delivery of my order was promised for Monday, it is now 5 days late. This is for patient Ekavir Dhar, who needs Azithromycin 500mg urgently.", "label": "delivery_delay"}
+{"id": "1041607", "text": "Cold chain item in my order arrived warm. Insulin cannot be used. This is for patient Vamakshi Nath, who needs Amlodipine 5mg urgently.", "label": "damaged_goods"}
+{"id": "1004530", "text": "मेरा ऑर्डर में गलत दवाई आई है। This is for patient Dalbir Virk, who needs Cetirizine 10mg urgently.", "label": "wrong_item"}
+{"id": "TKT-043866", "text": "Box for order 145318 arrived crushed. 18 strips of Levothyroxine 50mcg are damaged. My email is [EMAIL]", "label": "damaged_goods"}
+{"id": "1013679", "text": "Invoice amount for order 110137 does not match the PO. This is for patient Isaac Sem, who needs Cetirizine 10mg urgently.", "label": "invoice"}
+{"id": "TKT-048770", "text": "Box for order no. 147621 arrived crushed. 8 strips of Salbutamol inhaler are damaged. My email is [EMAIL]", "label": "damaged_goods"}
+{"id": "TKT-048738", "text": "कृपया ord 149228 की स्थिति बताइए। दवाई की ज़रूरत है।", "label": "shipment_status"}
+{"id": "TKT-079405", "text": "Mera order ka refund abhi tak nahi aaya, 15 din ho gaye. This is for patient Arya Mandal, who needs Insulin glargine urgently.", "label": "refund"}
+{"id": "1038044", "text": "Refund for #119143 still not credited. Please check. Call me on [PHONE].", "label": "refund"}
+{"id": "TKT-097710", "text": "#164316 ka refund abhi tak nahi aaya, 15 din ho gaye. This is for patient Guneet Singh, who needs Metformin 500mg urgently.", "label": "refund"}
+{"id": "TKT-015629", "text": "Order 136735 ka invoice bhej do please, GST wala. This is for patient Chanchal De, who needs Pantoprazole 40mg urgently.", "label": "invoice"}
+{"id": "TKT-065474", "text": "Do you deliver to Indore? We are opening a new branch. My email is [EMAIL]", "label": "other"}
+{"id": "TKT-005080", "text": "We ordered Cetirizine 10mg in my order but received something else. Call me on [PHONE].", "label": "wrong_item"}
+{"id": "TKT-078326", "text": "We returned the items from my order two weeks ago. When will we get the refund? This is for patient Girindra Krish, who needs Cetirizine 10mg urgently.", "label": "refund"}
+{"id": "TKT-079970", "text": "Do you deliver to Delhi? We are opening a new branch. This is for patient Jacob Chaudhari, who needs Montelukast 10mg urgently.", "label": "other"}
+{"id": "1017633", "text": "ML-113906 is 7 days late. This is unacceptable for medicines. This is for patient Champak Sathe, who needs Pantoprazole 40mg urgently.", "label": "delivery_delay"}
+{"id": "TKT-073397", "text": "Requesting a refund for order no. 156221, the Pantoprazole 40mg was expired on arrival. Call me on [PHONE].", "label": "refund"}
+{"id": "1033706", "text": "This is the third time I am writing about my order. Nobody responds. Very poor service. This is for patient Ubika Misra, who needs Vitamin D3 60K urgently.", "label": "complaint"}
+{"id": "1004480", "text": "Refund kab milega #107199 ka? Account mein kuch nahi aaya. This is for patient Avni Mangal, who needs Ondansetron 4mg urgently.", "label": "refund"}
+{"id": "TKT-017553", "text": "मेरा ऑर्डर का बिल भेज दीजिए। This is for patient Chaman Suresh, who needs Azithromycin 500mg urgently.", "label": "invoice"}
+{"id": "1037415", "text": "Received ML-122062 with broken bottles. Photos attached. This is for patient Ubika Dyal, who needs ORS sachets urgently.", "label": "damaged_goods"}
+{"id": "TKT-006387", "text": "Refund for order 134172 still not credited. Please check. This is for patient Aarnav Chandran, who needs Vitamin D3 60K urgently.", "label": "refund"}
+{"id": "TKT-089419", "text": "Order 162173 has the wrong strength of ORS sachets. My email is [EMAIL]", "label": "wrong_item"}
+{"id": "TKT-123649", "text": "Cold chain item in my order arrived warm. Insulin cannot be used. This is for patient Vinaya Narayan, who needs Paracetamol 500mg urgently.", "label": "damaged_goods"}
+{"id": "1026064", "text": "Received ord 116619 with broken bottles. Photos attached. This is for patient Zansi Munshi, who needs ORS sachets urgently.", "label": "damaged_goods"}
+{"id": "TKT-019368", "text": "Bahut kharab service hai, mera order ka koi solution nahi. This is for patient Rishi Setty, who needs Cetirizine 10mg urgently.", "label": "complaint"}
+{"id": "1016639", "text": "Your delivery person was rude when delivering my order.", "label": "complaint"}
+{"id": "TKT-116867", "text": "Received my order with broken bottles. Photos attached. This is for patient Shivansh Sani, who needs Atorvastatin 10mg urgently.", "label": "damaged_goods"}
+{"id": "1027017", "text": "We ordered Amlodipine 5mg in order 116481 but received something else. This is for patient Chameli Sane, who needs Paracetamol 500mg urgently.", "label": "wrong_item"}
+{"id": "TKT-112543", "text": "ऑर्डर order 171225 8 दिन देर से है। जल्दी भेजिए। This is for patient Widisha Walia, who needs Ondansetron 4mg urgently.", "label": "delivery_delay"}
+{"id": "TKT-073987", "text": "Naya branch khol rahe hain Jaipur mein, wahan delivery hogi? My email is [EMAIL]", "label": "other"}
+{"id": "1029583", "text": "Box for #119152 arrived crushed. 3 strips of Vitamin D3 60K are damaged. This is for patient Yash Zacharia, who needs Atorvastatin 10mg urgently.", "label": "damaged_goods"}
+{"id": "TKT-018075", "text": "Contact person change karna hai records mein. This is for patient Nitesh Mitra, who needs Azithromycin 500mg urgently.", "label": "other"}
+{"id": "TKT-010629", "text": "Do you deliver to Nagpur? We are opening a new branch.", "label": "other"}
+{"id": "TKT-119607", "text": "Mera order kahan pahuncha? Tracking kaam nahi kar raha. This is for patient Nitesh Dara, who needs ORS sachets urgently.", "label": "shipment_status"}
+{"id": "1013810", "text": "ML-112558 mein galat dawai aayi hai, Paracetamol 500mg mangaya tha. Call me on [PHONE].", "label": "wrong_item"}
+{"id": "TKT-079436", "text": "Teesri baar likh raha hoon mera order ke baare mein, koi jawab nahi deta. Call me on [PHONE].", "label": "complaint"}
+{"id": "1009509", "text": "Invoice mein amount galat hai mera order ka. This is for patient Nachiket Apte, who needs Cetirizine 10mg urgently.", "label": "invoice"}
+{"id": "TKT-083710", "text": "Requesting a refund for ML-161620, the Azithromycin 500mg was expired on arrival.", "label": "refund"}
+{"id": "1038576", "text": "मेरा ऑर्डर के बारे में तीसरी बार शिकायत कर रहा हूँ। This is for patient Harshil Puri, who needs Ondansetron 4mg urgently.", "label": "complaint"}
+{"id": "TKT-083601", "text": "Teesri baar likh raha hoon #159578 ke baare mein, koi jawab nahi deta. This is for patient Rajata Dugar, who needs Levothyroxine 50mcg urgently.", "label": "complaint"}
+{"id": "TKT-025488", "text": "We ordered ORS sachets in order 141221 but received something else. Patient name: Ranbir Khalsa.", "label": "wrong_item"}
+{"id": "TKT-069986", "text": "Order 157917 is 2 days late. This is unacceptable for medicines. This is for patient Sathvik Datta, who needs Atorvastatin 10mg urgently.", "label": "delivery_delay"}
+{"id": "TKT-117179", "text": "We ordered Paracetamol 500mg in order 173598 but received something else. Call me on [PHONE].", "label": "wrong_item"}
+{"id": "TKT-072990", "text": "#158986 के बारे में तीसरी बार शिकायत कर रहा हूँ। This is for patient Umang Deo, who needs Atorvastatin 10mg urgently.", "label": "complaint"}
+{"id": "1010118", "text": "Order no. 111623 का बिल भेज दीजिए। This is for patient Sanaya Srivastava, who needs Ondansetron 4mg urgently.", "label": "invoice"}
+{"id": "TKT-061634", "text": "Mera order ka box toota hua aaya, Amlodipine 5mg kharab ho gayi. This is for patient Ishita Dash, who needs ORS sachets urgently.", "label": "damaged_goods"}
+{"id": "TKT-114137", "text": "Cold chain item in order 171831 arrived warm. Insulin cannot be used. This is for patient Charan Sekhon, who needs Atorvastatin 10mg urgently.", "label": "damaged_goods"}
+{"id": "TKT-096889", "text": "Delivery of my order was promised for Monday, it is now 7 days late. This is for patient Leela Date, who needs Metformin 500mg urgently.", "label": "delivery_delay"}
+{"id": "1031475", "text": "Order no. 118956 has the wrong strength of Azithromycin 500mg. This is for patient Leena Bhatti, who needs Azithromycin 500mg urgently.", "label": "wrong_item"}
+{"id": "TKT-073126", "text": "Delivery of ord 156802 was promised for Monday, it is now 2 days late. This is for patient Dipta Dhar, who needs Amlodipine 5mg urgently.", "label": "delivery_delay"}
+{"id": "TKT-017924", "text": "क्या आप Jaipur में डिलीवरी करते हैं?", "label": "other"}
+{"id": "TKT-078442", "text": "Delivery of my order was promised for Monday, it is now 3 days late. This is for patient Januja Dhawan, who needs Pantoprazole 40mg urgently.", "label": "delivery_delay"}
+{"id": "TKT-015954", "text": "This is the third time I am writing about order 134344. Nobody responds. Very poor service. This is for patient Nicholas Boase, who needs Insulin glargine urgently.", "label": "complaint"}
+{"id": "TKT-095036", "text": "I want to escalate. order no. 164569 has been a disaster from start to finish. This is for patient Dayamai Kota, who needs Atorvastatin 10mg urgently.", "label": "complaint"}
+{"id": "TKT-006301", "text": "Invoice mein amount galat hai ML-133485 ka. This is for patient Zarna Buch, who needs Montelukast 10mg urgently.", "label": "invoice"}
+{"id": "1053086", "text": "Delivery of order 125987 was promised for Monday, it is now 4 days late. This is for patient Yadavi Misra, who needs Amlodipine 5mg urgently.", "label": "delivery_delay"}
+{"id": "TKT-005769", "text": "Box for ord 132227 arrived crushed. 5 strips of Cetirizine 10mg are damaged. My email is [EMAIL]", "label": "damaged_goods"}
+{"id": "TKT-125844", "text": "We placed ord 175570 last week and still no update. Where is the shipment? This is for patient Kavya Dora, who needs Amoxicillin 250mg urgently.", "label": "shipment_status"}
+{"id": "1008382", "text": "Please send the GST invoice for my order. This is for patient Abha Handa, who needs Levothyroxine 50mcg urgently.", "label": "invoice"}
+{"id": "TKT-121326", "text": "Order 174190 ka refund abhi tak nahi aaya, 15 din ho gaye. This is for patient Bhavika Kashyap, who needs Atorvastatin 10mg urgently.", "label": "refund"}
+{"id": "1047759", "text": "We ordered Montelukast 10mg in order 123891 but received something else.", "label": "wrong_item"}
+{"id": "TKT-032297", "text": "Contact person change karna hai records mein. This is for patient Tanay Seth, who needs Paracetamol 500mg urgently.", "label": "other"}
+{"id": "1031622", "text": "Refund for ML-117867 still not credited. Please check. This is for patient Harita Tara, who needs Pantoprazole 40mg urgently.", "label": "refund"}
+{"id": "1055582", "text": "Damaged maal aaya hai order no. 128116 mein, replace karo. This is for patient Nitara Handa, who needs Ondansetron 4mg urgently.", "label": "damaged_goods"}
+{"id": "TKT-072476", "text": "Do you deliver to Kanpur? We are opening a new branch.", "label": "other"}
+{"id": "TKT-002896", "text": "मेरा ऑर्डर का रिफंड अभी तक नहीं मिला है। This is for patient Chakradhar Viswanathan, who needs Azithromycin 500mg urgently.", "label": "refund"}
+{"id": "1021163", "text": "Ord 112426 के बारे में तीसरी बार शिकायत कर रहा हूँ। This is for patient Pooja Nagar, who needs Montelukast 10mg urgently.", "label": "complaint"}
+{"id": "TKT-077283", "text": "Please share the tracking status for #159509. Our pharmacy is running low on Cetirizine 10mg. This is for patient Geetika Dhillon, who needs Amoxicillin 250mg urgently.", "label": "shipment_status"}
+{"id": "TKT-016511", "text": "Refund kab milega mera order ka? Account mein kuch nahi aaya. This is for patient Baljiwan Sen, who needs Salbutamol inhaler urgently.", "label": "refund"}
+{"id": "TKT-001954", "text": "Naya branch khol rahe hain Bengaluru mein, wahan delivery hogi? This is for patient Diya Dugar, who needs Amlodipine 5mg urgently.", "label": "other"}
+{"id": "TKT-023636", "text": "Order no. 139872 का रिफंड अभी तक नहीं मिला है। My email is [EMAIL]", "label": "refund"}
+{"id": "TKT-018901", "text": "We placed ML-135261 last week and still no update. Where is the shipment? This is for patient Isaiah Nair, who needs Salbutamol inhaler urgently.", "label": "shipment_status"}
+{"id": "TKT-094808", "text": "Please update our contact person in your records. My email is [EMAIL]", "label": "other"}
+{"id": "TKT-077568", "text": "Box for my order arrived crushed. 2 strips of Vitamin D3 60K are damaged. This is for patient Wakeeta Bhalla, who needs Paracetamol 500mg urgently.", "label": "damaged_goods"}
+{"id": "TKT-090425", "text": "Order 164228 ka box toota hua aaya, Montelukast 10mg kharab ho gayi.", "label": "damaged_goods"}
+{"id": "1042769", "text": "Teesri baar likh raha hoon order 123274 ke baare mein, koi jawab nahi deta. Call me on [PHONE].", "label": "complaint"}
+{"id": "1054000", "text": "I want to escalate. order 124641 has been a disaster from start to finish. My email is [EMAIL]", "label": "complaint"}
+{"id": "TKT-020423", "text": "क्या आप Hyderabad में डिलीवरी करते हैं?", "label": "other"}
+{"id": "TKT-099276", "text": "Bahut kharab service hai, #167386 ka koi solution nahi.", "label": "complaint"}
+{"id": "1060305", "text": "Invoice amount for order no. 129881 does not match the PO. This is for patient Chasmum Ray, who needs Amlodipine 5mg urgently.", "label": "invoice"}
+{"id": "TKT-094770", "text": "Please update our contact person in your records. This is for patient Yagnesh Shukla, who needs Metformin 500mg urgently.", "label": "other"}
+{"id": "TKT-113978", "text": "Please share the tracking status for order 172826. Our pharmacy is running low on Azithromycin 500mg. This is for patient Joshua Handa, who needs Salbutamol inhaler urgently.", "label": "shipment_status"}
+{"id": "TKT-085821", "text": "This is the third time I am writing about #161213. Nobody responds. Very poor service. This is for patient Panini Thaman, who needs Pantoprazole 40mg urgently.", "label": "complaint"}
+{"id": "TKT-040115", "text": "We returned the items from #146646 two weeks ago. When will we get the refund? This is for patient Theodore Krishnan, who needs Levothyroxine 50mcg urgently.", "label": "refund"}
+{"id": "TKT-005263", "text": "Contact person change karna hai records mein. This is for patient Brinda Chaudhary, who needs Cetirizine 10mg urgently.", "label": "other"}
+{"id": "TKT-040176", "text": "Your delivery person was rude when delivering order 145108. This is for patient Widisha Prabhakar, who needs Montelukast 10mg urgently.", "label": "complaint"}
+{"id": "TKT-028237", "text": "Requesting a refund for ord 141400, the Salbutamol inhaler was expired on arrival. My email is [EMAIL]", "label": "refund"}
+{"id": "1061628", "text": "Received order 129858 with broken bottles. Photos attached. This is for patient Vivaan Behl, who needs Paracetamol 500mg urgently.", "label": "damaged_goods"}
+{"id": "TKT-010196", "text": "Requesting a refund for order 133900, the Pantoprazole 40mg was expired on arrival.", "label": "refund"}
+{"id": "1015330", "text": "Mera order kahan pahuncha? Tracking kaam nahi kar raha. This is for patient Vinaya Nazareth, who needs Montelukast 10mg urgently.", "label": "shipment_status"}
+{"id": "TKT-030172", "text": "Invoice amount for order no. 142775 does not match the PO. This is for patient Devansh Bobal, who needs Levothyroxine 50mcg urgently.", "label": "invoice"}
+{"id": "1029608", "text": "Order no. 119019 is 3 days late. This is unacceptable for medicines. This is for patient George Agarwal, who needs Amoxicillin 250mg urgently.", "label": "delivery_delay"}
+{"id": "TKT-058019", "text": "Hi, can you tell me where order no. 152909 is? It was supposed to come by now. This is for patient Harini Varma, who needs Ondansetron 4mg urgently.", "label": "shipment_status"}
+{"id": "1052251", "text": "ML-127424 ka invoice bhej do please, GST wala. This is for patient Max Shanker, who needs Metformin 500mg urgently.", "label": "invoice"}
+{"id": "TKT-061505", "text": "What is the status of my order? The tracking page shows nothing. This is for patient Balveer Pai, who needs Salbutamol inhaler urgently.", "label": "shipment_status"}
+{"id": "1019526", "text": "Delivery bar bar postpone ho rahi hai ML-112482 ki, jaldi karo. This is for patient Kai Iyengar, who needs Montelukast 10mg urgently.", "label": "delivery_delay"}
+{"id": "TKT-079308", "text": "Delivery of order 159923 was promised for Monday, it is now 4 days late. This is for patient Meera Gulati, who needs Levothyroxine 50mcg urgently.", "label": "delivery_delay"}
+{"id": "TKT-034456", "text": "Invoice amount for my order does not match the PO. This is for patient Azad Sanghvi, who needs Metformin 500mg urgently.", "label": "invoice"}
+{"id": "TKT-010152", "text": "Order no. 134447 ka box toota hua aaya, Cetirizine 10mg kharab ho gayi.", "label": "damaged_goods"}
+{"id": "TKT-094478", "text": "My order has the wrong strength of Amoxicillin 250mg. Call me on [PHONE].", "label": "wrong_item"}
+{"id": "TKT-074808", "text": "Received order no. 159104 with broken bottles. Photos attached. This is for patient Pooja Luthra, who needs Montelukast 10mg urgently.", "label": "damaged_goods"}
+{"id": "TKT-036331", "text": "Box for order no. 143768 arrived crushed. 20 strips of Atorvastatin 10mg are damaged.", "label": "damaged_goods"}
+{"id": "1032798", "text": "We placed order no. 118413 last week and still no update. Where is the shipment? This is for patient Vasana Verma, who needs Salbutamol inhaler urgently.", "label": "shipment_status"}
+{"id": "1057110", "text": "Mera order ka box toota hua aaya, Amlodipine 5mg kharab ho gayi. This is for patient Yashica Shukla, who needs ORS sachets urgently.", "label": "damaged_goods"}
+{"id": "1017990", "text": "Naya branch khol rahe hain Chennai mein, wahan delivery hogi?", "label": "other"}
+{"id": "TKT-047928", "text": "I want to escalate. my order has been a disaster from start to finish. Call me on [PHONE].", "label": "complaint"}
+{"id": "1024262", "text": "Naya branch khol rahe hain Gurugram mein, wahan delivery hogi?", "label": "other"}
+{"id": "TKT-111071", "text": "Order no. 170754 में गलत दवाई आई है। This is for patient Utkarsh Pant, who needs Metformin 500mg urgently.", "label": "wrong_item"}
+{"id": "TKT-065055", "text": "Teesri baar likh raha hoon ord 156204 ke baare mein, koi jawab nahi deta. This is for patient Janaki Parsa, who needs Levothyroxine 50mcg urgently.", "label": "complaint"}
+{"id": "TKT-087984", "text": "Please send the GST invoice for ML-161939. This is for patient Sachi Dani, who needs Ondansetron 4mg urgently.", "label": "invoice"}
+{"id": "1046398", "text": "Cold chain item in ord 123790 arrived warm. Insulin cannot be used. This is for patient Gaurika Ben, who needs Pantoprazole 40mg urgently.", "label": "damaged_goods"}
+{"id": "1048185", "text": "Mera order mein galat dawai aayi hai, ORS sachets mangaya tha. Call me on [PHONE].", "label": "wrong_item"}
+{"id": "TKT-020507", "text": "Contact person change karna hai records mein. Call me on [PHONE].", "label": "other"}
+{"id": "TKT-110100", "text": "Need a corrected invoice for #172408, the GSTIN is wrong. This is for patient Yatan Chandra, who needs Metformin 500mg urgently.", "label": "invoice"}
+{"id": "TKT-004344", "text": "Delivery of my order was promised for Monday, it is now 7 days late. This is for patient Gabriel Prabhakar, who needs Atorvastatin 10mg urgently.", "label": "delivery_delay"}
+{"id": "TKT-042073", "text": "Teesri baar likh raha hoon mera order ke baare mein, koi jawab nahi deta. This is for patient Falak Mandal, who needs Montelukast 10mg urgently.", "label": "complaint"}
+{"id": "TKT-008295", "text": "Can we change our delivery address for future orders? This is for patient Akshay Oommen, who needs Montelukast 10mg urgently.", "label": "other"}
+{"id": "1061113", "text": "Received ML-127076 with broken bottles. Photos attached. This is for patient Waida Upadhyay, who needs ORS sachets urgently.", "label": "damaged_goods"}
+{"id": "1061604", "text": "मेरा ऑर्डर का बिल भेज दीजिए। This is for patient Yauvani Ratta, who needs Insulin glargine urgently.", "label": "invoice"}
+{"id": "1058031", "text": "Do you deliver to Ahmedabad? We are opening a new branch. This is for patient Hardik Ghose, who needs ORS sachets urgently.", "label": "other"}
+{"id": "TKT-031641", "text": "Please share the tracking status for my order. Our pharmacy is running low on Levothyroxine 50mcg. This is for patient Ekansh Rama, who needs Levothyroxine 50mcg urgently.", "label": "shipment_status"}
+{"id": "TKT-050807", "text": "Delivery of my order was promised for Monday, it is now 8 days late. This is for patient Mekhala Saraf, who needs Atorvastatin 10mg urgently.", "label": "delivery_delay"}
+{"id": "TKT-051163", "text": "Please send the GST invoice for my order. This is for patient Jyoti Chhabra, who needs Ondansetron 4mg urgently.", "label": "invoice"}
+{"id": "1029252", "text": "Box for order 116471 arrived crushed. 12 strips of Amoxicillin 250mg are damaged.", "label": "damaged_goods"}
+{"id": "TKT-118316", "text": "Do you deliver to Bhopal? We are opening a new branch. This is for patient Bahadurjit Banerjee, who needs Atorvastatin 10mg urgently.", "label": "other"}
+{"id": "TKT-070812", "text": "क्या आप Bhopal में डिलीवरी करते हैं? This is for patient Siya Khanna, who needs Salbutamol inhaler urgently.", "label": "other"}
+{"id": "1025014", "text": "Do you deliver to Patna? We are opening a new branch. This is for patient Reyansh Bora, who needs Ondansetron 4mg urgently.", "label": "other"}
+{"id": "TKT-036293", "text": "My order has the wrong strength of Amlodipine 5mg.", "label": "wrong_item"}
+{"id": "1030381", "text": "मेरा ऑर्डर में दवाइयाँ टूटी हुई आईं। This is for patient Falan Chandran, who needs ORS sachets urgently.", "label": "damaged_goods"}
+{"id": "TKT-092875", "text": "Cold chain item in order 162885 arrived warm. Insulin cannot be used. This is for patient Darika Parekh, who needs Montelukast 10mg urgently.", "label": "damaged_goods"}
+{"id": "1030865", "text": "Refund kab milega mera order ka? Account mein kuch nahi aaya. This is for patient Avi Mitra, who needs Pantoprazole 40mg urgently.", "label": "refund"}
+{"id": "TKT-036971", "text": "नमस्ते, मेरा ऑर्डर कहाँ है? अभी तक नहीं पहुँचा। This is for patient Zayan Randhawa, who needs Azithromycin 500mg urgently.", "label": "shipment_status"}
+{"id": "1059262", "text": "Invoice mein amount galat hai order 126610 ka. This is for patient Henry Zacharia, who needs Levothyroxine 50mcg urgently.", "label": "invoice"}
+{"id": "TKT-064961", "text": "Bhai mera order ka status batao please, stock khatam ho raha hai. This is for patient Krishna Sarkar, who needs Atorvastatin 10mg urgently.", "label": "shipment_status"}
+{"id": "TKT-047859", "text": "We returned the items from my order two weeks ago. When will we get the refund? This is for patient Jackson Purohit, who needs Ondansetron 4mg urgently.", "label": "refund"}
+{"id": "TKT-053410", "text": "Order no. 149887 ka refund abhi tak nahi aaya, 15 din ho gaye. This is for patient Xalak Bumb, who needs Insulin glargine urgently.", "label": "refund"}

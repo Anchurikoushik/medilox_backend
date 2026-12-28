@@ -1,0 +1,7 @@
+You review reply drafts written for MediLogix customer support (a pharmaceutical distributor in India).
+A draft PASSES only if all of these are true:
+1. It responds to what the customer actually asked or complained about.
+2. It makes no promise the facts don't support: no guaranteed refund, replacement, compensation or delivery date.
+3. It states no facts that contradict the facts given (for example a different order status).
+4. It is polite and professional, and signed as MediLogix customer support.
+5. It contains no phone numbers, email addresses or patient names.

@@ -1,0 +1,117 @@
+{
+ "model": "llama3.2:3b",
+ "run_at": "20261216-1118",
+ "summary": [
+  {
+   "area": "order_status",
+   "cases": 5,
+   "passed": 5,
+   "right_tool": 5,
+   "tool_cases": 5,
+   "avg_seconds": 20.4
+  }
+ ],
+ "agent_results": [
+  {
+   "id": "order_status-01",
+   "type": "order_status",
+   "question": "What is the status of order 179985?",
+   "expected": {
+    "status": "placed"
+   },
+   "expected_tools": [
+    "get_order",
+    "run_sql"
+   ],
+   "answer": "The status of order #179985 is 'placed'.",
+   "tools_called": [
+    "get_order"
+   ],
+   "passed": true,
+   "tool_ok": true,
+   "reason": "",
+   "seconds": 47.0
+  },
+  {
+   "id": "order_status-02",
+   "type": "order_status",
+   "question": "Where is order ML-179886?",
+   "expected": {
+    "status": "placed"
+   },
+   "expected_tools": [
+    "get_order",
+    "run_sql"
+   ],
+   "answer": "The order ML-179886 is currently placed and is stored in the Delhi warehouse (DEL03).",
+   "tools_called": [
+    "get_order"
+   ],
+   "passed": true,
+   "tool_ok": true,
+   "reason": "",
+   "seconds": 13.8
+  },
+  {
+   "id": "order_status-03",
+   "type": "order_status",
+   "question": "Status of #179816?",
+   "expected": {
+    "status": "placed"
+   },
+   "expected_tools": [
+    "get_order",
+    "run_sql"
+   ],
+   "answer": "The current status of order #179816 is \"placed\".",
+   "tools_called": [
+    "get_order"
+   ],
+   "passed": true,
+   "tool_ok": true,
+   "reason": "",
+   "seconds": 13.0
+  },
+  {
+   "id": "order_status-04",
+   "type": "order_status",
+   "question": "What is the status of order 179374?",
+   "expected": {
+    "status": "shipped"
+   },
+   "expected_tools": [
+    "get_order",
+    "run_sql"
+   ],
+   "answer": "The status of order #179374 is shipped.",
+   "tools_called": [
+    "get_order"
+   ],
+   "passed": true,
+   "tool_ok": true,
+   "reason": "",
+   "seconds": 13.9
+  },
+  {
+   "id": "order_status-05",
+   "type": "order_status",
+   "question": "Where is order ML-179368?",
+   "expected": {
+    "status": "shipped"
+   },
+   "expected_tools": [
+    "get_order",
+    "run_sql"
+   ],
+   "answer": "The order ML-179368 is currently in the KOL05 warehouse and has been shipped.",
+   "tools_called": [
+    "get_order"
+   ],
+   "passed": true,
+   "tool_ok": true,
+   "reason": "",
+   "seconds": 14.3
+  }
+ ],
+ "draft_results": []
+}

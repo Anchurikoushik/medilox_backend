@@ -1,0 +1,161 @@
+id,text,label,prediction
+1044979,Please share the tracking status for my order. Our pharmacy is running low on Levothyroxine 50mcg.,shipment_status,shipment_status
+TKT-019841,"Hi, can you tell me where order no. 139273 is? It was supposed to come by now. This is for patient Oliver Nadkarni, who needs Cetirizine 10mg urgently.",shipment_status,shipment_status
+1001266,"Hello, order no. 106486 kab aayega? Abhi tak koi update nahi hai. This is for patient Vedant Nanda, who needs Amoxicillin 250mg urgently.",shipment_status,shipment_status
+TKT-087121,"Hello, mera order kab aayega? Abhi tak koi update nahi hai. This is for patient Veda Varty, who needs ORS sachets urgently.",shipment_status,shipment_status
+TKT-062148,"Order 153686 kahan pahuncha? Tracking kaam nahi kar raha. This is for patient Janya Maharaj, who needs Atorvastatin 10mg urgently.",shipment_status,shipment_status
+TKT-033491,"ML-143126 kahan pahuncha? Tracking kaam nahi kar raha. This is for patient Qadim Kapur, who needs Azithromycin 500mg urgently.",shipment_status,shipment_status
+TKT-122978,"Please share the tracking status for ML-174428. Our pharmacy is running low on Vitamin D3 60K. This is for patient Ekapad Sachar, who needs Amoxicillin 250mg urgently.",shipment_status,shipment_status
+TKT-071625,"Bhai mera order ka status batao please, stock khatam ho raha hai. This is for patient Urvashi Padmanabhan, who needs Vitamin D3 60K urgently.",shipment_status,shipment_status
+TKT-004114,Please share the tracking status for order no. 132514. Our pharmacy is running low on Amlodipine 5mg. My email is [EMAIL],shipment_status,shipment_status
+1014215,"Please share the tracking status for order 111268. Our pharmacy is running low on Salbutamol inhaler. This is for patient Tamanna Behl, who needs Insulin glargine urgently.",shipment_status,shipment_status
+TKT-068705,"कृपया मेरा ऑर्डर की स्थिति बताइए। दवाई की ज़रूरत है। This is for patient Pahal Suresh, who needs Atorvastatin 10mg urgently.",shipment_status,shipment_status
+1019554,"What is the status of my order? The tracking page shows nothing. This is for patient Rachana Kuruvilla, who needs Paracetamol 500mg urgently.",shipment_status,shipment_status
+TKT-023089,"We placed #137755 last week and still no update. Where is the shipment? This is for patient Anjali Dubey, who needs Ondansetron 4mg urgently.",shipment_status,shipment_status
+1031979,"What is the status of order no. 117325? The tracking page shows nothing. This is for patient Kamala Subramaniam, who needs Amoxicillin 250mg urgently.",shipment_status,shipment_status
+1063991,"नमस्ते, मेरा ऑर्डर कहाँ है? अभी तक नहीं पहुँचा। This is for patient George Dube, who needs Azithromycin 500mg urgently.",shipment_status,shipment_status
+1062135,"नमस्ते, order no. 130163 कहाँ है? अभी तक नहीं पहुँचा। This is for patient Rudra Rajan, who needs Insulin glargine urgently.",shipment_status,shipment_status
+1036128,"Please share the tracking status for my order. Our pharmacy is running low on Insulin glargine. This is for patient Nirja Kala, who needs Cetirizine 10mg urgently.",shipment_status,shipment_status
+1031095,"Bhai order no. 119130 ka status batao please, stock khatam ho raha hai. This is for patient Raagini Baral, who needs ORS sachets urgently.",shipment_status,shipment_status
+TKT-123434,"ML-175870 kahan pahuncha? Tracking kaam nahi kar raha. This is for patient Aarav Borde, who needs Levothyroxine 50mcg urgently.",shipment_status,shipment_status
+TKT-097074,"Bhai mera order ka status batao please, stock khatam ho raha hai. This is for patient Amaira Ramaswamy, who needs Metformin 500mg urgently.",shipment_status,shipment_status
+TKT-047555,"ऑर्डर मेरा ऑर्डर 3 दिन देर से है। जल्दी भेजिए। This is for patient Raksha Das, who needs Metformin 500mg urgently.",delivery_delay,shipment_status
+TKT-100299,"My order is 7 days late. This is unacceptable for medicines. This is for patient Triveni Kannan, who needs Montelukast 10mg urgently.",delivery_delay,shipment_status
+TKT-021072,"Delivery for order 137648 keeps getting postponed. Please escalate. This is for patient Samarth Kunda, who needs Insulin glargine urgently.",delivery_delay,shipment_status
+TKT-033932,Delivery for ord 144054 keeps getting postponed. Please escalate. Call me on [PHONE].,delivery_delay,shipment_status
+TKT-057678,"Delivery for my order keeps getting postponed. Please escalate. This is for patient Utkarsh Patla, who needs Ondansetron 4mg urgently.",delivery_delay,shipment_status
+TKT-001952,"Delivery for order 131016 keeps getting postponed. Please escalate. This is for patient Jeet Gour, who needs Insulin glargine urgently.",delivery_delay,shipment_status
+TKT-082817,"Delivery for order 162626 keeps getting postponed. Please escalate. This is for patient Chasmum Sama, who needs Insulin glargine urgently.",delivery_delay,shipment_status
+TKT-054065,"Delivery for my order keeps getting postponed. Please escalate. This is for patient Pranav Mody, who needs Amoxicillin 250mg urgently.",delivery_delay,shipment_status
+TKT-016809,"ऑर्डर ord 136385 6 दिन देर से है। जल्दी भेजिए। This is for patient Rishi Kala, who needs Amoxicillin 250mg urgently.",delivery_delay,shipment_status
+1016873,"Delivery of my order was promised for Monday, it is now 7 days late. This is for patient Rishi Arya, who needs Salbutamol inhaler urgently.",delivery_delay,delivery_delay
+TKT-122757,"Delivery of ML-175811 was promised for Monday, it is now 3 days late. This is for patient Faqid Narayan, who needs Atorvastatin 10mg urgently.",delivery_delay,delivery_delay
+TKT-021105,Delivery for order no. 139646 keeps getting postponed. Please escalate. Call me on [PHONE].,delivery_delay,shipment_status
+1008222,"My order is 2 days late. This is unacceptable for medicines. This is for patient Oliver Shukla, who needs Vitamin D3 60K urgently.",delivery_delay,shipment_status
+1010356,"ऑर्डर मेरा ऑर्डर 2 दिन देर से है। जल्दी भेजिए। This is for patient Urvashi Gandhi, who needs Vitamin D3 60K urgently.",delivery_delay,shipment_status
+TKT-063850,"My order is 2 days late. This is unacceptable for medicines. This is for patient Charita Pal, who needs Vitamin D3 60K urgently.",delivery_delay,shipment_status
+TKT-039954,"Ord 144315 3 din late hai, kya ho raha hai? This is for patient Aachal Anand, who needs Amlodipine 5mg urgently.",delivery_delay,shipment_status
+TKT-123688,"Delivery for my order keeps getting postponed. Please escalate. This is for patient Dominic Bal, who needs Metformin 500mg urgently.",delivery_delay,shipment_status
+TKT-089841,"#161555 is 7 days late. This is unacceptable for medicines. This is for patient Balvan Subramanian, who needs Montelukast 10mg urgently.",delivery_delay,delivery_delay
+1017266,"Delivery bar bar postpone ho rahi hai order 112633 ki, jaldi karo. Call me on [PHONE].",delivery_delay,shipment_status
+TKT-076208,"Order no. 156947 is 9 days late. This is unacceptable for medicines. This is for patient Veer Chaudhry, who needs Atorvastatin 10mg urgently.",delivery_delay,shipment_status
+TKT-122714,"Requesting a refund for order 177079, the Cetirizine 10mg was expired on arrival. My email is [EMAIL]",refund,refund
+TKT-013635,"Refund for my order still not credited. Please check. This is for patient Aishani More, who needs Levothyroxine 50mcg urgently.",refund,refund
+TKT-103200,"Requesting a refund for order 170139, the Metformin 500mg was expired on arrival. This is for patient Bahadurjit Ahuja, who needs Vitamin D3 60K urgently.",refund,refund
+TKT-036188,"Requesting a refund for my order, the Levothyroxine 50mcg was expired on arrival. This is for patient Jeet Shroff, who needs Insulin glargine urgently.",refund,refund
+TKT-017037,"We returned the items from ML-134739 two weeks ago. When will we get the refund? This is for patient Gautam Jaggi, who needs Vitamin D3 60K urgently.",refund,refund
+TKT-121769,"Order 176565 ka refund abhi tak nahi aaya, 15 din ho gaye. This is for patient Rajata Rajan, who needs Azithromycin 500mg urgently.",refund,refund
+TKT-120150,"Requesting a refund for my order, the ORS sachets was expired on arrival. This is for patient Vasatika Dhawan, who needs Vitamin D3 60K urgently.",refund,refund
+TKT-111104,"We returned the items from ML-173095 two weeks ago. When will we get the refund? This is for patient Amruta Lall, who needs Amoxicillin 250mg urgently.",refund,refund
+TKT-058704,"Refund for ML-151380 still not credited. Please check. This is for patient Jeevika Wali, who needs Pantoprazole 40mg urgently.",refund,refund
+1041030,"Requesting a refund for order no. 121101, the Insulin glargine was expired on arrival. This is for patient Ubika Dugar, who needs Ondansetron 4mg urgently.",refund,refund
+1025921,"We returned the items from my order two weeks ago. When will we get the refund? This is for patient Zehaan Sahni, who needs Azithromycin 500mg urgently.",refund,refund
+TKT-006222,"Refund for order no. 130765 still not credited. Please check. This is for patient Radha Chowdhury, who needs Ondansetron 4mg urgently.",refund,refund
+1044769,"Ord 121425 का रिफंड अभी तक नहीं मिला है। This is for patient Chavvi Mane, who needs Azithromycin 500mg urgently.",refund,refund
+TKT-105744,"We returned the items from my order two weeks ago. When will we get the refund? This is for patient Bhanumati Majumdar, who needs Cetirizine 10mg urgently.",refund,refund
+1030089,"We returned the items from my order two weeks ago. When will we get the refund? This is for patient Daniel Soni, who needs ORS sachets urgently.",refund,refund
+TKT-008770,"Order 131525 ka refund abhi tak nahi aaya, 15 din ho gaye.",refund,refund
+TKT-101297,"Requesting a refund for my order, the Ondansetron 4mg was expired on arrival. This is for patient Azad Mital, who needs Azithromycin 500mg urgently.",refund,refund
+TKT-108375,"Requesting a refund for order no. 169442, the Paracetamol 500mg was expired on arrival. Call me on [PHONE].",refund,refund
+TKT-008277,"Requesting a refund for order no. 131695, the Amlodipine 5mg was expired on arrival. This is for patient Ishanvi Varty, who needs Metformin 500mg urgently.",refund,refund
+TKT-056452,"मेरा ऑर्डर का रिफंड अभी तक नहीं मिला है। This is for patient Brinda Bedi, who needs Levothyroxine 50mcg urgently.",refund,refund
+TKT-100118,"ML-168523 ka box toota hua aaya, Cetirizine 10mg kharab ho gayi.",damaged_goods,damaged_goods
+TKT-112458,"Received ord 171025 with broken bottles. Photos attached. This is for patient Abdul Halder, who needs Pantoprazole 40mg urgently.",damaged_goods,damaged_goods
+TKT-084946,"मेरा ऑर्डर में दवाइयाँ टूटी हुई आईं। This is for patient Nirja Ganguly, who needs Ondansetron 4mg urgently.",damaged_goods,damaged_goods
+TKT-074745,Cold chain item in order 156982 arrived warm. Insulin cannot be used. Call me on [PHONE].,damaged_goods,damaged_goods
+TKT-028062,"मेरा ऑर्डर में दवाइयाँ टूटी हुई आईं। This is for patient Samaksh Kala, who needs Montelukast 10mg urgently.",damaged_goods,damaged_goods
+1053938,"Damaged maal aaya hai order no. 126066 mein, replace karo. Call me on [PHONE].",damaged_goods,damaged_goods
+1053185,"Box for my order arrived crushed. 11 strips of Cetirizine 10mg are damaged. This is for patient Niharika Shetty, who needs Cetirizine 10mg urgently.",damaged_goods,damaged_goods
+TKT-047011,"Order no. 145742 ka box toota hua aaya, Salbutamol inhaler kharab ho gayi. My email is [EMAIL]",damaged_goods,damaged_goods
+TKT-056996,"Box for order 152800 arrived crushed. 12 strips of Levothyroxine 50mcg are damaged. This is for patient Leena Kara, who needs Paracetamol 500mg urgently.",damaged_goods,damaged_goods
+1041212,"Box for order 122920 arrived crushed. 7 strips of Pantoprazole 40mg are damaged. This is for patient Tanish Tara, who needs Levothyroxine 50mcg urgently.",damaged_goods,damaged_goods
+TKT-012638,"Damaged maal aaya hai ML-134803 mein, replace karo. This is for patient Mohini Prakash, who needs Salbutamol inhaler urgently.",damaged_goods,damaged_goods
+1060880,"Order 129880 ka box toota hua aaya, Levothyroxine 50mcg kharab ho gayi. This is for patient Alexander Sama, who needs ORS sachets urgently.",damaged_goods,damaged_goods
+TKT-036224,Box for ML-141618 arrived crushed. 7 strips of Montelukast 10mg are damaged.,damaged_goods,damaged_goods
+TKT-085946,"Damaged maal aaya hai ML-163185 mein, replace karo. This is for patient Ayaan Batta, who needs Azithromycin 500mg urgently.",damaged_goods,damaged_goods
+TKT-092944,Box for order no. 163255 arrived crushed. 14 strips of ORS sachets are damaged. Call me on [PHONE].,damaged_goods,damaged_goods
+TKT-026237,Box for my order arrived crushed. 8 strips of Paracetamol 500mg are damaged.,damaged_goods,damaged_goods
+1002673,"Received order no. 108912 with broken bottles. Photos attached. This is for patient Jackson Tella, who needs Levothyroxine 50mcg urgently.",damaged_goods,damaged_goods
+TKT-107723,"Order 168573 ka box toota hua aaya, Ondansetron 4mg kharab ho gayi.",damaged_goods,damaged_goods
+TKT-065197,Box for my order arrived crushed. 12 strips of Ondansetron 4mg are damaged. My email is [EMAIL],damaged_goods,damaged_goods
+TKT-109681,"Received ML-170264 with broken bottles. Photos attached. This is for patient Aarush Datta, who needs Salbutamol inhaler urgently.",damaged_goods,damaged_goods
+TKT-008522,"Wrong item bheja hai mera order mein. This is for patient Triya Gupta, who needs ORS sachets urgently.",wrong_item,wrong_item
+1003587,#108007 has the wrong strength of Cetirizine 10mg.,wrong_item,wrong_item
+TKT-021804,"मेरा ऑर्डर में गलत दवाई आई है। This is for patient Tanveer Madan, who needs Insulin glargine urgently.",wrong_item,wrong_item
+1048957,Order no. 123848 has the wrong strength of Amoxicillin 250mg. Call me on [PHONE].,wrong_item,wrong_item
+1049916,"Order 124210 mein galat dawai aayi hai, Pantoprazole 40mg mangaya tha.",wrong_item,wrong_item
+TKT-126966,"Order 177329 mein galat dawai aayi hai, Paracetamol 500mg mangaya tha. My email is [EMAIL]",wrong_item,wrong_item
+1016931,"Wrong item bheja hai mera order mein. This is for patient Pushti Mittal, who needs Cetirizine 10mg urgently.",wrong_item,wrong_item
+1000321,We ordered Ondansetron 4mg in #104665 but received something else. My email is [EMAIL],wrong_item,wrong_item
+TKT-027865,"Order 141654 mein galat dawai aayi hai, Paracetamol 500mg mangaya tha. Call me on [PHONE].",wrong_item,wrong_item
+TKT-063258,"Order no. 153337 mein galat dawai aayi hai, Insulin glargine mangaya tha. My email is [EMAIL]",wrong_item,wrong_item
+TKT-084108,"We ordered Salbutamol inhaler in my order but received something else. This is for patient Chavvi Mukherjee, who needs Levothyroxine 50mcg urgently.",wrong_item,wrong_item
+1029092,"#118794 mein galat dawai aayi hai, Atorvastatin 10mg mangaya tha. My email is [EMAIL]",wrong_item,wrong_item
+TKT-103091,"Order 167101 has the wrong strength of Metformin 500mg. This is for patient Aayush Wagle, who needs Ondansetron 4mg urgently.",wrong_item,wrong_item
+1000038,Order 106347 has the wrong strength of Ondansetron 4mg.,wrong_item,wrong_item
+1010623,"#111151 has the wrong strength of Ondansetron 4mg. This is for patient Laban Bahl, who needs ORS sachets urgently.",wrong_item,wrong_item
+TKT-123505,Ord 176358 has the wrong strength of Pantoprazole 40mg. Patient name: Yasti Sarkar.,wrong_item,wrong_item
+TKT-013927,"Order no. 134034 में गलत दवाई आई है। This is for patient Avi Rao, who needs Azithromycin 500mg urgently.",wrong_item,wrong_item
+TKT-059609,"Wrong item delivered for ML-152984. Please arrange pickup and replacement. This is for patient Leena Srinivas, who needs ORS sachets urgently.",wrong_item,wrong_item
+TKT-017568,"Wrong item bheja hai mera order mein. This is for patient Hritik Soman, who needs Ondansetron 4mg urgently.",wrong_item,wrong_item
+TKT-040128,"मेरा ऑर्डर में गलत दवाई आई है। This is for patient Vanya De, who needs Amlodipine 5mg urgently.",wrong_item,wrong_item
+1025680,"Order no. 115170 ka invoice bhej do please, GST wala. This is for patient Isaac Sawhney, who needs Amlodipine 5mg urgently.",invoice,invoice
+1057488,"Need a corrected invoice for my order, the GSTIN is wrong. This is for patient Eiravati Sarraf, who needs ORS sachets urgently.",invoice,invoice
+TKT-048610,Order 147405 का बिल भेज दीजिए। Call me on [PHONE].,invoice,invoice
+TKT-023371,"Mera order ka invoice bhej do please, GST wala. This is for patient Ekalinga Gour, who needs Levothyroxine 50mcg urgently.",invoice,invoice
+TKT-078249,"Mera order ka invoice bhej do please, GST wala. This is for patient Yug Biswas, who needs Ondansetron 4mg urgently.",invoice,invoice
+TKT-036232,"#142674 का बिल भेज दीजिए। This is for patient Tamanna Acharya, who needs Pantoprazole 40mg urgently.",invoice,invoice
+TKT-012923,"Order no. 134204 ka invoice bhej do please, GST wala. Call me on [PHONE].",invoice,invoice
+TKT-089631,"Invoice mein amount galat hai #165141 ka. This is for patient Sarthak Varughese, who needs Paracetamol 500mg urgently.",invoice,invoice
+TKT-102098,"Need a corrected invoice for order 168959, the GSTIN is wrong. This is for patient Vyanjana Bhatnagar, who needs Azithromycin 500mg urgently.",invoice,invoice
+TKT-056725,"Please send the GST invoice for my order. This is for patient Chakrika Wagle, who needs Azithromycin 500mg urgently.",invoice,invoice
+1047428,"Please send the GST invoice for ML-125074. This is for patient Reyansh Sundaram, who needs Insulin glargine urgently.",invoice,invoice
+TKT-109571,"Invoice mein amount galat hai mera order ka. This is for patient Advaith Suri, who needs Paracetamol 500mg urgently.",invoice,invoice
+1061476,"Mera order ka invoice bhej do please, GST wala. This is for patient Hitesh Borde, who needs Pantoprazole 40mg urgently.",invoice,invoice
+TKT-049749,"Please send the GST invoice for my order. This is for patient Rachit Bhakta, who needs Atorvastatin 10mg urgently.",invoice,invoice
+TKT-097508,"Invoice mein amount galat hai order 166042 ka. This is for patient Bhavani Garg, who needs Vitamin D3 60K urgently.",invoice,invoice
+TKT-025029,"Invoice mein amount galat hai mera order ka. This is for patient Christopher Gara, who needs Levothyroxine 50mcg urgently.",invoice,invoice
+TKT-069732,"Invoice mein amount galat hai mera order ka. This is for patient Avi Shankar, who needs Azithromycin 500mg urgently.",invoice,invoice
+1036213,"Please send the GST invoice for #119665. This is for patient Lila Badami, who needs Insulin glargine urgently.",invoice,invoice
+TKT-038782,"Need a corrected invoice for order 145788, the GSTIN is wrong. This is for patient Gautam Kalla, who needs Amlodipine 5mg urgently.",invoice,invoice
+1049280,"Invoice mein amount galat hai mera order ka. This is for patient Bahadurjit Vora, who needs Amoxicillin 250mg urgently.",invoice,invoice
+TKT-004808,"This is the third time I am writing about #130329. Nobody responds. Very poor service. This is for patient Mitesh Agrawal, who needs Salbutamol inhaler urgently.",complaint,complaint
+TKT-024596,Order 141047 के बारे में तीसरी बार शिकायत कर रहा हूँ। My email is [EMAIL],complaint,complaint
+TKT-009683,"Teesri baar likh raha hoon mera order ke baare mein, koi jawab nahi deta. This is for patient Timothy Lala, who needs Levothyroxine 50mcg urgently.",complaint,complaint
+TKT-080015,"Bahut kharab service hai, ML-161246 ka koi solution nahi. My email is [EMAIL]",complaint,complaint
+1031555,"I want to escalate. order 117808 has been a disaster from start to finish. This is for patient Guneet Khalsa, who needs Amoxicillin 250mg urgently.",complaint,complaint
+TKT-093082,"Bahut kharab service hai, order 165066 ka koi solution nahi. This is for patient Mason Kade, who needs Atorvastatin 10mg urgently.",complaint,complaint
+1020727,"This is the third time I am writing about order no. 113943. Nobody responds. Very poor service. This is for patient Aadi Kapur, who needs Insulin glargine urgently.",complaint,complaint
+1058348,"Your delivery person was rude when delivering my order. This is for patient Siya Dar, who needs Vitamin D3 60K urgently.",complaint,complaint
+TKT-086368,"This is the third time I am writing about order no. 161147. Nobody responds. Very poor service. This is for patient Aarush Shere, who needs Cetirizine 10mg urgently.",complaint,complaint
+1024039,"I want to escalate. order no. 115652 has been a disaster from start to finish. This is for patient Ansh Oak, who needs Ondansetron 4mg urgently.",complaint,complaint
+TKT-098685,"Bahut kharab service hai, mera order ka koi solution nahi. This is for patient Kai Ratti, who needs Montelukast 10mg urgently.",complaint,complaint
+TKT-107872,"मेरा ऑर्डर के बारे में तीसरी बार शिकायत कर रहा हूँ। This is for patient Frederick Naik, who needs Pantoprazole 40mg urgently.",complaint,complaint
+TKT-018082,"Your delivery person was rude when delivering #137476. This is for patient Zilmil Saraf, who needs Insulin glargine urgently.",complaint,complaint
+TKT-015816,Your delivery person was rude when delivering ord 134457. Call me on [PHONE].,complaint,complaint
+TKT-106884,"Bahut kharab service hai, mera order ka koi solution nahi. Call me on [PHONE].",complaint,complaint
+TKT-060954,"Your delivery person was rude when delivering #153740. This is for patient Ayaan Kibe, who needs Pantoprazole 40mg urgently.",complaint,complaint
+1032272,"Teesri baar likh raha hoon order no. 119122 ke baare mein, koi jawab nahi deta. Call me on [PHONE].",complaint,shipment_status
+TKT-018442,"Bahut kharab service hai, mera order ka koi solution nahi.",complaint,complaint
+TKT-072323,"This is the third time I am writing about my order. Nobody responds. Very poor service. This is for patient Nathan Chowdhury, who needs Pantoprazole 40mg urgently.",complaint,complaint
+1062026,"Teesri baar likh raha hoon #127612 ke baare mein, koi jawab nahi deta. This is for patient Madhavi Bhatti, who needs Insulin glargine urgently.",complaint,shipment_status
+TKT-064243,Can we change our delivery address for future orders? My email is [EMAIL],other,invoice
+1029182,Can we change our delivery address for future orders?,other,invoice
+TKT-066871,"Naya branch khol rahe hain Delhi mein, wahan delivery hogi? Call me on [PHONE].",other,shipment_status
+TKT-026286,"क्या आप Surat में डिलीवरी करते हैं? This is for patient Neel Suresh, who needs Pantoprazole 40mg urgently.",other,shipment_status
+TKT-075669,"क्या आप Lucknow में डिलीवरी करते हैं? This is for patient Aarnav Gara, who needs Atorvastatin 10mg urgently.",other,shipment_status
+TKT-010461,Do you deliver to Kochi? We are opening a new branch.,other,invoice
+TKT-041563,"Naya branch khol rahe hain Kanpur mein, wahan delivery hogi?",other,other
+TKT-054251,"क्या आप Hyderabad में डिलीवरी करते हैं? This is for patient Champak Ghose, who needs Insulin glargine urgently.",other,shipment_status
+TKT-073173,"Contact person change karna hai records mein. This is for patient Ekantika Karpe, who needs Amlodipine 5mg urgently.",other,wrong_item
+1045598,Do you deliver to Patna? We are opening a new branch. My email is [EMAIL],other,invoice
+TKT-007508,"Do you deliver to Ahmedabad? We are opening a new branch. This is for patient Bhavani Acharya, who needs Metformin 500mg urgently.",other,shipment_status
+1043631,"Naya branch khol rahe hain Hyderabad mein, wahan delivery hogi?",other,shipment_status
+TKT-121026,"Can we change our delivery address for future orders? This is for patient Riya Shan, who needs Insulin glargine urgently.",other,wrong_item
+TKT-028382,"Contact person change karna hai records mein. This is for patient Henry Desai, who needs Pantoprazole 40mg urgently.",other,wrong_item
+TKT-110942,"Contact person change karna hai records mein. This is for patient Baghyawati Maharaj, who needs Metformin 500mg urgently.",other,complaint
+TKT-023654,Do you deliver to Nagpur? We are opening a new branch. Call me on [PHONE].,other,invoice
+TKT-007594,"Please update our contact person in your records. This is for patient Lila Sha, who needs Paracetamol 500mg urgently.",other,wrong_item
+1059938,"Can we change our delivery address for future orders? This is for patient Ojas Rattan, who needs Insulin glargine urgently.",other,wrong_item
+1013993,क्या आप Kolkata में डिलीवरी करते हैं? My email is [EMAIL],other,shipment_status
+TKT-091777,Do you deliver to Kolkata? We are opening a new branch. Call me on [PHONE].,other,invoice

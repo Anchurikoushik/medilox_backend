@@ -1,0 +1,4 @@
+id,question_or_ticket,reason,answer_or_draft,tools_called
+order_customer-01,Which customer placed order 162421?,expected customer 'Nayak Polyclinic',The customer with order ID ML-162421 is not found in the database.,get_customer
+order_customer-02,Which customer placed order 151838?,expected customer 'Arya Nursing Home',I couldn't find any customer with ID 151838.,get_customer
+ticket_order_status-01,Ticket 1056531: what is the status of the order it is about?,expected status 'unknown',I couldn't find any order with the ID 1056531.,get_order
